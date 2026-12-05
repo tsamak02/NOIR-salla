@@ -1,7 +1,7 @@
 {
     "type": "react",
     "name": {
-        "ar": "ESRAA",
+        "ar": "إسراء",
         "en": "ESRAA"
     },
     "version": "1.0.0",
@@ -3034,5 +3034,9 @@
                 }
             ]
         }
-    ]
+    ],
+    "description": {
+        "ar": null,
+        "en": null
+    }
 }
