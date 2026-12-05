@@ -1374,7 +1374,7 @@
                 "en": "Hero"
             },
             "icon": "sicon-image",
-            "image": "/images/components/noir-hero.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-hero.png",
             "path": "home.noir-hero",
             "is_default": true,
             "fields": [
@@ -1694,7 +1694,7 @@
                 "en": "Featured Categories"
             },
             "icon": "sicon-grid",
-            "image": "/images/components/noir-featured-categories.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-featured-categories.png",
             "path": "home.noir-featured-categories",
             "is_default": true,
             "fields": [
@@ -1810,7 +1810,7 @@
                 "en": "Store Features"
             },
             "icon": "sicon-check-circle",
-            "image": "/images/components/noir-store-features.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-store-features.png",
             "path": "home.noir-store-features",
             "is_default": true,
             "fields": [
@@ -1911,7 +1911,7 @@
                 "en": "Flash Discounts"
             },
             "icon": "sicon-discount-calculator",
-            "image": "/images/components/noir-flash-discounts.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-flash-discounts.png",
             "path": "home.noir-flash-discounts",
             "is_default": true,
             "fields": [
@@ -1984,7 +1984,7 @@
                 "en": "Featured Products"
             },
             "icon": "sicon-star",
-            "image": "/images/components/noir-featured-products.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-featured-products.png",
             "path": "home.noir-featured-products",
             "is_default": true,
             "fields": [
@@ -2089,7 +2089,7 @@
                 "en": "Best Sellers"
             },
             "icon": "sicon-trophy",
-            "image": "/images/components/noir-best-sellers.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-best-sellers.png",
             "path": "home.noir-best-sellers",
             "is_default": true,
             "fields": [
@@ -2197,7 +2197,7 @@
                 "en": "New Arrivals"
             },
             "icon": "sicon-clock",
-            "image": "/images/components/noir-new-arrivals.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-new-arrivals.png",
             "path": "home.noir-new-arrivals",
             "is_default": true,
             "fields": [
@@ -2284,7 +2284,7 @@
                 "en": "Editorial Banner"
             },
             "icon": "sicon-rectangle",
-            "image": "/images/components/noir-editorial-banner.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-editorial-banner.png",
             "path": "home.noir-editorial-banner",
             "is_default": true,
             "fields": [
@@ -2489,7 +2489,7 @@
                 "en": "Signature Collection"
             },
             "icon": "sicon-star",
-            "image": "/images/components/noir-signature-collection.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-signature-collection.png",
             "path": "home.noir-signature-collection",
             "is_default": true,
             "fields": [
@@ -2615,7 +2615,7 @@
                 "en": "Gift Collections"
             },
             "icon": "sicon-gift",
-            "image": "/images/components/noir-gift-collections.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-gift-collections.png",
             "path": "home.noir-gift-collections",
             "is_default": true,
             "fields": [
@@ -2747,7 +2747,7 @@
                 "en": "Brands"
             },
             "icon": "sicon-tag",
-            "image": "/images/components/noir-brands.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-brands.png",
             "path": "home.noir-brands",
             "is_default": true,
             "fields": [
@@ -2802,7 +2802,7 @@
                 "en": "Testimonials"
             },
             "icon": "sicon-chat",
-            "image": "/images/components/noir-testimonials.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-testimonials.png",
             "path": "home.noir-testimonials",
             "is_default": true,
             "fields": [
@@ -2918,7 +2918,7 @@
                 "en": "Blog"
             },
             "icon": "sicon-newspaper",
-            "image": "/images/components/noir-blog.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-blog.png",
             "path": "home.noir-blog",
             "is_default": true,
             "fields": [
@@ -2982,7 +2982,7 @@
                 "en": "YouTube"
             },
             "icon": "sicon-youtube",
-            "image": "/images/components/noir-youtube.svg",
+            "image": "https://raw.githubusercontent.com/tsamak02/NOIR-salla/main/public/images/components/noir-youtube.png",
             "path": "home.noir-youtube",
             "is_default": true,
             "fields": [
