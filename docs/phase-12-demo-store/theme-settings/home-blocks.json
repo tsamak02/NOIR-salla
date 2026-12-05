@@ -1,0 +1,271 @@
+{
+  "store": {
+    "id": "54021119",
+    "name": "NOIR Demo Store",
+    "url": "https://demostore.salla.sa/dev-flei7aluqgazsora"
+  },
+  "palette": {
+    "charcoal": "#171717",
+    "warm_ivory": "#F6F2EB",
+    "soft_sand": "#DCD1C0",
+    "muted_gold": "#AA9168"
+  },
+  "home_blocks": [
+    {
+      "path": "noir-hero",
+      "note": "Create 3 hero slides/blocks or rotate these values across three hero instances if the editor supports multiple.",
+      "slides": [
+        {
+          "eyebrow": "NOIR Demo",
+          "title_ar": "دار للعطر بصوت هادئ",
+          "title_en": "A fragrance house in a quieter voice",
+          "description_ar": "معاينة تحريرية لعطور النيش والعود ضمن هوية الفحم والعاج.",
+          "description_en": "An editorial preview of niche scent and oud within charcoal and ivory.",
+          "primary_btn_text_ar": "تسوّق المجموعة",
+          "primary_btn_text_en": "Shop the edit",
+          "primary_btn_url": "/categories",
+          "secondary_btn_text_ar": "اقرأ المجلة",
+          "secondary_btn_text_en": "Read the journal",
+          "secondary_btn_url": "/blog",
+          "image": "https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "mobile_image": "https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "overlay_opacity": "40",
+          "section_height": "lg"
+        },
+        {
+          "eyebrow": "Oriental Edit",
+          "title_ar": "كثبان العود",
+          "title_en": "Dunes of Oud",
+          "description_ar": "شرقيات دافئة ودهن عود بتركيبة تجريبية للاختبار.",
+          "description_en": "Warm oriental oils prepared as demo catalogue for theme testing.",
+          "primary_btn_text_ar": "استكشف العود",
+          "primary_btn_text_en": "Explore oud",
+          "primary_btn_url": "/categories",
+          "image": "https://images.pexels.com/photos/2587370/pexels-photo-2587370.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "overlay_opacity": "35"
+        },
+        {
+          "eyebrow": "Gifting",
+          "title_ar": "أطقم بهدوء فخم",
+          "title_en": "Gift sets, quietly composed",
+          "description_ar": "تقديمات جاهزة للمناسبات بتغليف تحريري.",
+          "description_en": "Occasion-ready sets with an editorial wrap.",
+          "primary_btn_text_ar": "أطقم الهدايا",
+          "primary_btn_text_en": "Gift collections",
+          "primary_btn_url": "/categories",
+          "image": "https://images.pexels.com/photos/1961795/pexels-photo-1961795.jpeg?auto=compress&cs=tinysrgb&w=1920",
+          "overlay_opacity": "38"
+        }
+      ]
+    },
+    {
+      "path": "noir-featured-categories",
+      "title_ar": "تصنيفات الدار",
+      "title_en": "House categories",
+      "auto_fill_categories": true,
+      "limit": 5,
+      "layout_style": "editorial",
+      "expected_categories": [
+        "عطور نيش فاخرة",
+        "عطور شرقية وعود",
+        "بخور ومباخر",
+        "هدايا فاخرة وأطقم",
+        "إكسسوارات عطرية منزلية"
+      ]
+    },
+    {
+      "path": "noir-store-features",
+      "title_ar": "وعد الدار",
+      "title_en": "House promises",
+      "background_color": "#F6F2EB",
+      "items": [
+        {
+          "icon": "sicon-shipping-fast",
+          "title_ar": "شحن بترتيب هادئ",
+          "title_en": "Considered shipping",
+          "description_ar": "تعبئة متأنية تناسب الهدايا الفاخرة.",
+          "description_en": "Careful packing suited to luxury gifting."
+        },
+        {
+          "icon": "sicon-shield-check",
+          "title_ar": "أصالة العرض التجريبي",
+          "title_en": "Demo authenticity",
+          "description_ar": "محتوى تجريبي موثّق لاختبار الثيم فقط.",
+          "description_en": "Documented demo content for theme testing only."
+        },
+        {
+          "icon": "sicon-refresh",
+          "title_ar": "إرجاع مرن",
+          "title_en": "Flexible returns",
+          "description_ar": "سياسة إرجاع تجريبية لأغراض المعاينة.",
+          "description_en": "Demo returns policy for preview purposes."
+        },
+        {
+          "icon": "sicon-credit-card",
+          "title_ar": "دفع آمن",
+          "title_en": "Secure checkout",
+          "description_ar": "مسارات دفع سلة الرسمية دون تنفيذ مدفوعات حقيقية في هذه المرحلة.",
+          "description_en": "Official Salla checkout paths; no real payments in this phase."
+        }
+      ]
+    },
+    {
+      "path": "noir-flash-discounts",
+      "title_ar": "عروض سريعة",
+      "title_en": "Flash edit",
+      "description_ar": "منتجات مخفضة بعروض ذات نهاية زمنية.",
+      "description_en": "Sale products tied to timed offers.",
+      "limit": 4,
+      "map_to_offers": [
+        "عرض منتصف الليل",
+        "عرض أطقم الهدايا"
+      ],
+      "suggested_skus": [
+        "NOIR-EDP-001",
+        "NOIR-EDP-007",
+        "NOIR-GFT-001",
+        "NOIR-GFT-003"
+      ]
+    },
+    {
+      "path": "noir-featured-products",
+      "title_ar": "مختارات الدار",
+      "title_en": "House selection",
+      "limit": 8,
+      "view_style": "grid",
+      "suggested_skus": [
+        "NOIR-EDP-001",
+        "NOIR-EDP-002",
+        "NOIR-EDP-003",
+        "NOIR-EDP-004",
+        "NOIR-OUD-001",
+        "NOIR-OUD-002",
+        "NOIR-GFT-001",
+        "NOIR-ACC-001"
+      ]
+    },
+    {
+      "path": "noir-best-sellers",
+      "title_ar": "الأكثر طلباً",
+      "title_en": "Most requested",
+      "source_mode": "selected",
+      "limit": 6,
+      "suggested_skus": [
+        "NOIR-EDP-001",
+        "NOIR-EDP-003",
+        "NOIR-OUD-001",
+        "NOIR-INC-001",
+        "NOIR-GFT-001",
+        "NOIR-ACC-002"
+      ]
+    },
+    {
+      "path": "noir-new-arrivals",
+      "title_ar": "وصل حديثاً",
+      "title_en": "Just arrived",
+      "limit": 6,
+      "layout_mode": "grid",
+      "note": "Will auto-fill from newest products after catalogue upload."
+    },
+    {
+      "path": "noir-editorial-banner",
+      "eyebrow_ar": "مجلة الدار",
+      "eyebrow_en": "House journal",
+      "title_ar": "طبقات العطر بوضوح هادئ",
+      "title_en": "Fragrance layers, quietly explained",
+      "description_ar": "مقال تحريري يشرح الثبات والفوحان دون ضجيج.",
+      "description_en": "An editorial note on longevity and projection without noise.",
+      "btn_text_ar": "اقرأ المقال",
+      "btn_text_en": "Read the piece",
+      "btn_url": "/blog",
+      "image": "https://images.pexels.com/photos/3059609/pexels-photo-3059609.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "text_direction": "overlay"
+    },
+    {
+      "path": "noir-signature-collection",
+      "title_ar": "مجموعة التوقيع: فحم منتصف الليل",
+      "title_en": "Signature: Midnight Charcoal",
+      "description_ar": "مجموعة توقيع تجريبية تجمع العود والنيش الداكن.",
+      "description_en": "A demo signature grouping dark niche and oud.",
+      "image": "https://images.pexels.com/photos/1190829/pexels-photo-1190829.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "background_color": "#171717",
+      "cta_text_ar": "استكشف المجموعة",
+      "cta_text_en": "Explore the collection",
+      "suggested_skus": [
+        "NOIR-EDP-001",
+        "NOIR-EDP-005",
+        "NOIR-OUD-001",
+        "NOIR-OUD-002"
+      ]
+    },
+    {
+      "path": "noir-gift-collections",
+      "title_ar": "مجموعات الإهداء",
+      "title_en": "Gift collections",
+      "items": [
+        {
+          "title_ar": "طقم نوار الثلاثي",
+          "title_en": "Noir Trio",
+          "subtitle_ar": "هدية تحريرية",
+          "subtitle_en": "Editorial gifting",
+          "image": "https://images.pexels.com/photos/264547/pexels-photo-264547.jpeg?auto=compress&cs=tinysrgb&w=1200",
+          "url": "/categories"
+        },
+        {
+          "title_ar": "كثبان المناسبات",
+          "title_en": "Dunes Occasion",
+          "subtitle_ar": "عود وبخور",
+          "subtitle_en": "Oud & incense",
+          "image": "https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=1200",
+          "url": "/categories"
+        },
+        {
+          "title_ar": "ثنائي العنبر",
+          "title_en": "Amber Duo",
+          "subtitle_ar": "تقديم رسمي",
+          "subtitle_en": "Formal presentation",
+          "image": "https://images.pexels.com/photos/5632397/pexels-photo-5632397.jpeg?auto=compress&cs=tinysrgb&w=1200",
+          "url": "/categories"
+        }
+      ]
+    },
+    {
+      "path": "noir-brands",
+      "title_ar": "دور الدار التجريبية",
+      "title_en": "Demo houses",
+      "expected_brands": [
+        "Atelier Noir",
+        "Dunes of Oud",
+        "Ivory Mist",
+        "Sable & Gold",
+        "Maison Amber"
+      ],
+      "note": "Leave brands empty to auto-list store brands after creation."
+    },
+    {
+      "path": "noir-testimonials",
+      "title_ar": "شهادات تجريبية",
+      "title_en": "Demo testimonials",
+      "limit": 6,
+      "note": "Do NOT create fake buyer reviews. Use theme-only demo quotes marked Demo Content, or leave block on real empty state until genuine reviews exist.",
+      "demo_quotes_file": "import/testimonials-demo.json"
+    },
+    {
+      "path": "noir-blog",
+      "title_ar": "مجلة NOIR",
+      "title_en": "NOIR Journal",
+      "description_ar": "مقالات تحريرية للاختبار.",
+      "description_en": "Editorial posts for testing.",
+      "expected_posts": 5
+    },
+    {
+      "path": "noir-youtube",
+      "title_ar": "من وراء التركيبة",
+      "title_en": "Behind the composition",
+      "description_ar": "فيديو اختياري — أدخل معرف يوتيوب حقيقي فقط.",
+      "description_en": "Optional — enter a real YouTube ID only.",
+      "youtube_id": "",
+      "policy": "Do not use fake video URLs. Leave empty until a licensed real video is available."
+    }
+  ]
+}

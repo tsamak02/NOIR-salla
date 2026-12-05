@@ -1,0 +1,14 @@
+export { NoirHero } from './NoirHero';
+export { NoirFeaturedCategories } from './NoirFeaturedCategories';
+export { NoirStoreFeatures } from './NoirStoreFeatures';
+export { NoirFlashDiscounts } from './NoirFlashDiscounts';
+export { NoirFeaturedProducts } from './NoirFeaturedProducts';
+export { NoirBestSellers } from './NoirBestSellers';
+export { NoirNewArrivals } from './NoirNewArrivals';
+export { NoirEditorialBanner } from './NoirEditorialBanner';
+export { NoirSignatureCollection } from './NoirSignatureCollection';
+export { NoirGiftCollections } from './NoirGiftCollections';
+export { NoirBrands } from './NoirBrands';
+export { NoirTestimonials } from './NoirTestimonials';
+export { NoirBlogSection } from './NoirBlogSection';
+export { NoirYoutube } from './NoirYoutube';

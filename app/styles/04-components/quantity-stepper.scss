@@ -1,0 +1,59 @@
+.s-quantity-input {
+  @apply inline-flex;
+
+  .s-quantity-input-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 44px;
+    border: 1px solid var(--noir-sand, #DCD1C0);
+    background-color: var(--noir-white, #FFFFFF);
+    border-radius: 2px;
+    padding-inline: 4px;
+  }
+
+  .s-quantity-input-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 0;
+    background: transparent;
+    color: var(--noir-ink, #171717);
+    fill: var(--noir-ink, #171717);
+    border-radius: 2px;
+    transition: background-color 180ms ease, color 180ms ease;
+
+    svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    &:hover:not(:disabled) {
+      background-color: var(--noir-surface, #F6F2EB);
+      color: var(--noir-gold, #AA9168);
+    }
+
+    &:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+  }
+
+  .s-quantity-input-input {
+    width: 40px;
+    border: 0;
+    background: transparent;
+    text-align: center;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--noir-ink, #171717);
+    box-shadow: none;
+
+    &:focus {
+      outline: none;
+      box-shadow: none;
+    }
+  }
+}

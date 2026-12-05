@@ -1,0 +1,27 @@
+node_modules
+dist
+.twilight
+.tanstack
+.wrangler
+.DS_Store
+coverage
+*.log
+app/routeTree.gen.ts
+
+# Local store link (store domain / id) — never commit
+.env
+.env.*
+!.env.example
+
+# Local editor preview state and uploads (dev only)
+twilight.preview.json
+twilight-preview-assets/
+
+# Standalone screenshot demo (not part of the theme)
+preview-demo/
+# Agent / local tooling
+.cursor/
+*.pem
+*.p12
+credentials.json
+salla-credentials*

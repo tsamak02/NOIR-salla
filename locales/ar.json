@@ -1,0 +1,237 @@
+{
+  "common": {
+    "titles": {
+      "home": "الرئيسية",
+      "cart": "حقيبة التسوق",
+      "products": "المنتجات",
+      "categories": "التصنيفات",
+      "wishlist": "المفضلة",
+      "account": "حسابي",
+      "brands": "العلامات التجارية",
+      "blog": "المدونة",
+      "search": "البحث"
+    },
+    "elements": {
+      "home": "الرئيسية",
+      "more": "المزيد",
+      "back": "رجوع",
+      "back_home": "العودة للرئيسية",
+      "close": "إغلاق",
+      "all_categories": "جميع التصنيفات",
+      "show_more": "عرض المزيد",
+      "show_less": "عرض أقل",
+      "view_all": "عرض الكل",
+      "discover": "اكتشف المجموعة",
+      "shop_now": "تسوق الآن",
+      "try_again": "إعادة المحاولة",
+      "remove": "إزالة من السلة",
+      "continue_shopping": "متابعة التسوق",
+      "select_options": "اختر الخيارات",
+      "search": "بحث",
+      "search_placeholder": "ابحث عن عطر، عود، أو مجموعة...",
+      "categories": "التصنيفات",
+      "wishlist": "المفضلة",
+      "account": "حسابي",
+      "cart": "السلة",
+      "menu": "القائمة",
+      "currency": "العملة",
+      "language": "اللغة",
+      "branches": "الفروع",
+      "language_and_currency": "اللغة والعملة",
+      "all_rights_reserved": "جميع الحقوق محفوظة"
+    },
+    "errors": {
+      "error_occurred": "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى.",
+      "image_unavailable": "الصورة غير متوفرة",
+      "404": "الصفحة غير موجودة"
+    },
+    "uploader": {
+      "drag_and_drop": "اسحب الملفات وأفلتها هنا",
+      "browse": "تصفح"
+    },
+    "messages": {
+      "required_fields": "يرجى استكمال الخيارات المطلوبة قبل المتابعة.",
+      "added_to_cart": "تمت إضافة المنتج إلى حقيبة التسوق",
+      "add_to_cart_failed": "تعذرت إضافة المنتج حالياً، يرجى التحقق من التوفر والمحاولة مرة أخرى.",
+      "wishlist_login_required": "سجّل الدخول لحفظ المنتجات في مفضلتك."
+    }
+  },
+  "blocks": {
+    "header": {
+      "cart": "حقيبة التسوق",
+      "login": "تسجيل الدخول",
+      "my_account": "حسابي",
+      "important_links": "روابط هامة",
+      "search": "بحث في المتجر",
+      "wishlist": "المفضلة",
+      "open_menu": "فتح قائمة التنقل"
+    },
+    "footer": {
+      "pages_links": "روابط وصفحات المتجر",
+      "contact": "تواصل معنا",
+      "social": "تابعنا",
+      "payments": "طرق الدفع المتاحة",
+      "tax_number": "الرقم الضريبي",
+      "commercial_number": "السجل التجاري",
+      "freelance_number": "وثيقة العمل الحر",
+      "download_apps": "تطبيقات المتجر",
+      "blog": "المدونة"
+    },
+    "home": {
+      "display_all": "عرض الكل",
+      "featured_categories": "التصنيفات المختارة",
+      "flash_discounts": "عروض لفترة محدودة",
+      "featured_products": "مختارات الدار",
+      "best_sellers": "الأكثر مبيعاً",
+      "curated_selection": "مختاراتنا الحصرية",
+      "new_arrivals": "وصل حديثاً",
+      "signature_collection": "المجموعة المميزة",
+      "gift_collections": "مجموعات الهدايا والإصدارات",
+      "brands": "دور العطور والعلامات",
+      "perfume_houses": "دور العطور",
+      "testimonials": "آراء عملائنا",
+      "blog": "مجلة نوار",
+      "editorial_journal": "المجلة التحريرية",
+      "read_article": "اقرأ المقال",
+      "ends_in": "ينتهي العرض خلال",
+      "play_video": "تشغيل الفيديو",
+      "hero_default_eyebrow": "دار العطور والعود",
+      "hero_default_title": "حيث يلتقي العود المعتّق بأناقة العطر الراقي",
+      "hero_default_description": "مجموعة تحريرية من العطور الفاخرة ودهن العود والبخور، مصنوعة بعناية وبكميات محدودة.",
+      "hero_default_cta": "اكتشف المجموعة"
+    },
+    "cart": {
+      "products": "المنتجات",
+      "item_total": "المجموع"
+    },
+    "order_options": {
+      "notes": "ملاحظات",
+      "file": "ملف مرفق",
+      "add_note": "إضافة ملاحظة",
+      "attach_file": "إرفاق ملف"
+    }
+  },
+  "pages": {
+    "products": {
+      "add_to_cart": "إضافة إلى الحقيبة",
+      "added_to_cart": "تمت الإضافة",
+      "out_of_stock": "نفد من المخزون",
+      "starting_price": "يبدأ من",
+      "price_tax_inclusive": "شامل ضريبة القيمة المضافة",
+      "quantity": "الكمية",
+      "remained": "متبقي :count فقط",
+      "sold": "تم بيع :count",
+      "sku": "رمز المنتج",
+      "barcode": "الباركود",
+      "weight": "الوزن",
+      "brand": "العلامة",
+      "category": "التصنيف",
+      "availability": "التوفر",
+      "in_stock": "متوفر للشحن",
+      "available_in_branches": "التوفر في الفروع",
+      "read_more": "عرض الوصف كاملاً",
+      "read_less": "عرض أقل",
+      "tax_included": "شامل ضريبة القيمة المضافة",
+      "size_guides": "دليل المقاسات",
+      "show_size_guides": "عرض دليل المقاسات",
+      "attachments": "المرفقات والملاحظات",
+      "add_note": "إضافة ملاحظة",
+      "add_file": "إرفاق ملف",
+      "notes_placeholder": "أضف ملاحظاتك أو تفاصيل الإهداء هنا...",
+      "select_branch": "اختر الفرع",
+      "play_video": "تشغيل الفيديو",
+      "similar_products": "منتجات قد تعجبك",
+      "number_of_files": "عدد الملفات",
+      "file_formats": "صيغ الملفات",
+      "file_expiration_period": "مدة الصلاحية",
+      "free_access_to_new_files": "وصول مجاني للتحديثات المستقبلية",
+      "share": "مشاركة",
+      "wishlist": "أضف للمفضلة",
+      "remove_wishlist": "إزالة من المفضلة",
+      "multiple_options": "تتوفر خيارات متعددة",
+      "options_title": "اختيارات المنتج",
+      "fragrance_specs": "التركيب والمواصفات العطرية",
+      "related_products": "قد يعجبك أيضاً",
+      "reviews_title": "تقييمات العملاء",
+      "calories": "سعرة حرارية",
+      "zoom_image": "تكبير الصورة",
+      "previous_image": "الصورة السابقة",
+      "next_image": "الصورة التالية",
+      "digital_files_title": "معلومات الملفات الرقمية",
+      "preorder_ends": "ينتهي الحجز المسبق خلال",
+      "no_search_results": "لا توجد منتجات مطابقة لعبارة البحث.",
+      "enter_search_query": "اكتب اسم العطر أو العود أو الكلمة المفتاحية للبحث."
+    },
+    "cart": {
+      "empty_cart": "حقيبة التسوق فارغة حالياً",
+      "empty_cart_subtitle": "استكشف مجموعات العطور والعود المختارة بعناية.",
+      "summary": "ملخص الطلب",
+      "items_total": "مجموع المنتجات",
+      "items_total_without_tax": "مجموع المنتجات (قبل الضريبة)",
+      "order_options_total": "خيارات إضافية",
+      "shipping_cost": "تكلفة الشحن",
+      "discount": "الخصم",
+      "VAT_tax_amount": "ضريبة القيمة المضافة",
+      "final_total": "الإجمالي النهائي",
+      "complete_order": "إتمام الطلب",
+      "have_coupon": "هل لديك كود خصم؟",
+      "coupon_placeholder": "أدخل كود الخصم",
+      "apply_coupon": "تطبيق الكوبون",
+      "apply_coupon_btn": "تطبيق",
+      "remove_coupon": "إلغاء الكوبون",
+      "coupon_error": "تعذر تطبيق كود الخصم، يرجى التأكد من صحته.",
+      "free_shipping": "الشحن المجاني",
+      "has_free_shipping": "أنت مؤهل للشحن المجاني",
+      "free_shipping_alert": "أضف بقيمة :amount للحصول على شحن مجاني",
+      "gift_widget_title": "أرسلها كهدية",
+      "cart_options_title": "خيارات الطلب الإضافية",
+      "item_added": "تمت إضافة المنتج إلى الحقيبة",
+      "view_cart": "عرض الحقيبة",
+      "update_failed": "تعذر تحديث الكمية حالياً، تم استرجاع الكمية السابقة.",
+      "delete_failed": "تعذرت إزالة المنتج حالياً، يرجى المحاولة مرة أخرى.",
+      "load_failed": "تعذر تحميل بيانات الحقيبة حالياً.",
+      "item_unavailable": "هذا المنتج لم يعد متوفراً بالكمية المطلوبة، يرجى إزالته أو تعديل الخيارات."
+    },
+    "categories": {
+      "filters": "الفلاتر",
+      "sorting": "ترتيب حسب",
+      "subcategories": "التصنيفات الفرعية",
+      "showing_count": "عرض :count منتج",
+      "tagged_products": "تشكيلة مختارة",
+      "no_products": "لا توجد منتجات في هذا التصنيف حالياً.",
+      "directory_subtitle": "استكشف تشكيلات العطور الفاخرة والعود والبخور وأطقم الهدايا المختارة.",
+      "filter_placeholder": "ابحث في التصنيفات...",
+      "no_matching_categories": "لا توجد تصنيفات مطابقة لبحثك.",
+      "no_categories": "لا توجد تصنيفات متاحة حالياً."
+    },
+    "brands": {
+      "subtitle": "استكشف أبرز دور العطور والعلامات التجارية الفاخرة المتوفرة في المتجر.",
+      "filter_placeholder": "ابحث عن علامة تجارية...",
+      "non_brands": "لا توجد علامات تجارية مضافة حالياً."
+    },
+    "blog_categories": {
+      "categories": "التصنيفات",
+      "tag": "الوسم",
+      "no_articles": "لا توجد مقالات منشورة حالياً."
+    },
+    "blog_articles": {
+      "related": "مقالات ذات صلة",
+      "author": "الكاتب"
+    },
+    "testimonials": {
+      "sort_by_date_desc": "الأحدث",
+      "sort_by_date_asc": "الأقدم",
+      "sort_by_rating_desc": "الأعلى تقييماً",
+      "sort_by_rating_asc": "الأقل تقييماً"
+    },
+    "not_found": {
+      "description": "الصفحة أو العطر الذي تبحث عنه قد يكون انتقل أو لم يعد متوفراً."
+    },
+    "loyalty_program": {
+      "free_product": "مجاني"
+    },
+    "blog": {
+      "no_articles": "لا توجد مقالات منشورة حالياً."
+    }
+  }
+}

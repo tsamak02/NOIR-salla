@@ -1,0 +1,166 @@
+/* NOIR Product Card — Architectural Luxury Styles */
+.noir-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--noir-white, #FFFFFF);
+  transition: border-color 240ms ease;
+
+  &--editorial {
+    border: 1px solid transparent;
+    &:hover {
+      border-color: var(--noir-sand, #DCD1C0);
+    }
+  }
+
+  &--minimal {
+    background-color: transparent;
+  }
+
+  &--image-focus {
+    border: 1px solid var(--noir-sand, #DCD1C0);
+  }
+
+  &--compact {
+    border: 1px solid var(--noir-sand, #DCD1C0);
+    padding: 10px;
+  }
+
+  &--horizontal {
+    flex-direction: row;
+    border: 1px solid var(--noir-sand, #DCD1C0);
+    padding: 12px;
+    gap: 14px;
+    align-items: center;
+  }
+}
+
+.noir-card__media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background-color: var(--noir-surface, #F6F2EB);
+
+  &--portrait {
+    aspect-ratio: 3 / 4;
+  }
+  &--square {
+    aspect-ratio: 1 / 1;
+  }
+  &--landscape {
+    aspect-ratio: 4 / 3;
+  }
+  &--auto {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+.noir-card__img-primary,
+.noir-card__img-secondary {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1), opacity 380ms ease;
+}
+
+.noir-card:hover .noir-card__img-primary--zoom {
+  transform: scale(1.03);
+}
+
+.noir-card__img-secondary {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.noir-card:hover .noir-card__img-secondary {
+  opacity: 1;
+}
+
+.noir-card__wishlist {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 10px;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--noir-sand, #DCD1C0);
+  color: var(--noir-charcoal, #171717);
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+
+  &:hover,
+  &.is-active {
+    border-color: var(--noir-charcoal, #171717);
+    color: var(--noir-gold, #AA9168);
+  }
+}
+
+.noir-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  border-radius: 2px;
+
+  &--discount {
+    background-color: var(--noir-charcoal, #171717);
+    color: #F6F2EB;
+  }
+
+  &--promo {
+    background-color: var(--noir-gold, #AA9168);
+    color: var(--noir-charcoal, #171717);
+  }
+
+  &--soldout {
+    background-color: #EFEAE1;
+    color: #55514B;
+    border: 1px solid var(--noir-sand, #DCD1C0);
+  }
+}
+
+.noir-card__add-wrap {
+  width: 100%;
+
+  salla-add-product-button {
+    display: block;
+    width: 100%;
+  }
+
+  .s-button-btn {
+    width: 100%;
+    min-height: 40px;
+    border-radius: 2px !important;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    border: 1px solid var(--noir-btn-bg, #171717) !important;
+    background-color: transparent !important;
+    color: var(--noir-ink, #171717) !important;
+    transition: background-color 200ms ease, color 200ms ease;
+
+    &:hover:not(:disabled) {
+      background-color: var(--noir-btn-bg, #171717) !important;
+      color: var(--noir-btn-text, #FFFFFF) !important;
+    }
+  }
+}
+
+.noir-card--editorial .noir-card__add-wrap .s-button-btn,
+.noir-card--image-focus .noir-card__add-wrap .s-button-btn {
+  background-color: var(--noir-btn-bg, #171717) !important;
+  color: var(--noir-btn-text, #FFFFFF) !important;
+
+  &:hover:not(:disabled) {
+    opacity: 0.88;
+  }
+}

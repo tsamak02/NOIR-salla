@@ -1,0 +1,19 @@
+body.menu-opened,
+body.modal-is-open {
+  #tidio-chat,
+  [id^='gb-widget'],
+  [class$='__feedback'],
+  #fb-root,
+  .fb_reset,
+  #chat-widget-container {
+    display: none !important;
+  }
+}
+
+.is-sticky-product-bar.product-single {
+  [id^='gb-widget'],
+  iframe.tawk-widget,
+  #fb-root .fb_dialog iframe[data-testid='bubble_iframe'] {
+    bottom: 84px !important;
+  }
+}

@@ -1,0 +1,41 @@
+.noir-mobile-bar {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 45;
+  background-color: var(--noir-white, #FFFFFF);
+  border-top: 1px solid var(--noir-sand, #DCD1C0);
+  padding-bottom: var(--safe-bottom);
+  box-shadow: 0 -4px 18px rgba(23, 23, 23, 0.05);
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}
+
+.noir-mobile-bar__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 52px;
+  flex: 1;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--noir-muted, #77736C);
+  background: transparent;
+  border: 0;
+  padding: 6px 4px;
+
+  &.is-active {
+    color: var(--noir-charcoal, #171717);
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 767px) {
+  .app-inner--has-bottom-bar {
+    padding-bottom: calc(64px + var(--flow-safe-bottom));
+  }
+}

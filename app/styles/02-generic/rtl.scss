@@ -1,0 +1,20 @@
+.rtl,
+[dir='rtl'] {
+  .rtl-range-slider {
+    transform: rotateY(180deg);
+  }
+
+  .rtl-range-numbers {
+    flex-direction: row-reverse;
+  }
+
+  .form-select,
+  select {
+    background-position: left 0.75rem center;
+    padding-right: 12px;
+  }
+
+  .noir-flip-rtl {
+    transform: scaleX(-1);
+  }
+}

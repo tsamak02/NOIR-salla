@@ -1,0 +1,494 @@
+[
+  {
+    "sku": "NOIR-EDP-001",
+    "name_ar": "فحم منتصف الليل EDP",
+    "name_en": "Midnight Charcoal EDP",
+    "category": "عطور نيش فاخرة",
+    "brand": "Atelier Noir",
+    "price": 420,
+    "sale_price": 360,
+    "quantity": 40,
+    "image": "https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "عطر نيش بقاعدة فحمية هادئة ولمسات خشبية جافة.",
+    "description_en": "A niche EDP with a quiet charcoal base and dry woody accents.",
+    "options": [
+      {
+        "name_ar": "الحجم",
+        "name_en": "Size",
+        "values": [
+          {
+            "ar": "30 مل",
+            "en": "30 ml",
+            "price_delta": 0
+          },
+          {
+            "ar": "75 مل",
+            "en": "75 ml",
+            "price_delta": 120
+          },
+          {
+            "ar": "100 مل",
+            "en": "100 ml",
+            "price_delta": 180
+          }
+        ]
+      }
+    ],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-EDP-002",
+    "name_ar": "عاج الصحراء Extrait",
+    "name_en": "Desert Ivory Extrait",
+    "category": "عطور نيش فاخرة",
+    "brand": "Ivory Mist",
+    "price": 680,
+    "sale_price": null,
+    "quantity": 18,
+    "image": "https://images.pexels.com/photos/1961795/pexels-photo-1961795.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "إكستره مركّز بلمسة عاجية ناعمة وقلب زهري مكتوم.",
+    "description_en": "A concentrated extrait with soft ivory florals and a muted heart.",
+    "options": [
+      {
+        "name_ar": "الحجم",
+        "name_en": "Size",
+        "values": [
+          {
+            "ar": "30 مل",
+            "en": "30 ml",
+            "price_delta": 0
+          },
+          {
+            "ar": "75 مل",
+            "en": "75 ml",
+            "price_delta": 120
+          },
+          {
+            "ar": "100 مل",
+            "en": "100 ml",
+            "price_delta": 180
+          }
+        ]
+      }
+    ],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-EDP-003",
+    "name_ar": "رمل ذهبي EDP",
+    "name_en": "Sable Gold EDP",
+    "category": "عطور نيش فاخرة",
+    "brand": "Sable & Gold",
+    "price": 390,
+    "sale_price": 329,
+    "quantity": 32,
+    "image": "https://images.pexels.com/photos/2587370/pexels-photo-2587370.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "عطر نهاري دافئ بنفحات رملية ولمسة ذهبية خافتة.",
+    "description_en": "A warm daytime EDP with sandy facets and muted gold warmth.",
+    "options": [
+      {
+        "name_ar": "الحجم",
+        "name_en": "Size",
+        "values": [
+          {
+            "ar": "30 مل",
+            "en": "30 ml",
+            "price_delta": 0
+          },
+          {
+            "ar": "75 مل",
+            "en": "75 ml",
+            "price_delta": 120
+          },
+          {
+            "ar": "100 مل",
+            "en": "100 ml",
+            "price_delta": 180
+          }
+        ]
+      }
+    ],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-EDP-004",
+    "name_ar": "ضباب العنبر Extrait",
+    "name_en": "Amber Mist Extrait",
+    "category": "عطور نيش فاخرة",
+    "brand": "Maison Amber",
+    "price": 720,
+    "sale_price": null,
+    "quantity": 12,
+    "image": "https://images.pexels.com/photos/3059609/pexels-photo-3059609.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "إكستره عنبري كثيف بثبات طويل ورائحة راتنجية ناعمة.",
+    "description_en": "A dense amber extrait with long wear and soft resinous trails.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-EDP-005",
+    "name_ar": "ظل الأبنوس EDP",
+    "name_en": "Ebony Shade EDP",
+    "category": "عطور نيش فاخرة",
+    "brand": "Atelier Noir",
+    "price": 450,
+    "sale_price": 399,
+    "quantity": 0,
+    "image": "https://images.pexels.com/photos/1190829/pexels-photo-1190829.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "عطر داكن بلمسات أبنوس وتوابل جافة. (نفد مخزون تجريبي)",
+    "description_en": "A dark EDP with ebony woods and dry spice. (Demo out of stock)",
+    "options": [
+      {
+        "name_ar": "الحجم",
+        "name_en": "Size",
+        "values": [
+          {
+            "ar": "30 مل",
+            "en": "30 ml",
+            "price_delta": 0
+          },
+          {
+            "ar": "75 مل",
+            "en": "75 ml",
+            "price_delta": 120
+          },
+          {
+            "ar": "100 مل",
+            "en": "100 ml",
+            "price_delta": 180
+          }
+        ]
+      }
+    ],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "out"
+  },
+  {
+    "sku": "NOIR-EDP-006",
+    "name_ar": "حرير الليل Extrait",
+    "name_en": "Night Silk Extrait",
+    "category": "عطور نيش فاخرة",
+    "brand": "Ivory Mist",
+    "price": 760,
+    "sale_price": null,
+    "quantity": 9,
+    "image": "https://images.pexels.com/photos/1557980/pexels-photo-1557980.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "إكستره حريري ليلي بشخصية ناعمة ومخملية.",
+    "description_en": "A silky nocturnal extrait with a soft velvet character.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-EDP-007",
+    "name_ar": "حبر الصحراء EDP",
+    "name_en": "Desert Ink EDP",
+    "category": "عطور نيش فاخرة",
+    "brand": "Sable & Gold",
+    "price": 410,
+    "sale_price": 349,
+    "quantity": 28,
+    "image": "https://images.pexels.com/photos/965990/pexels-photo-965990.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "عطر جاف بلمسة حبر صحراوي وخشب فاتح.",
+    "description_en": "A dry EDP with desert-ink facets and pale woods.",
+    "options": [
+      {
+        "name_ar": "الحجم",
+        "name_en": "Size",
+        "values": [
+          {
+            "ar": "30 مل",
+            "en": "30 ml",
+            "price_delta": 0
+          },
+          {
+            "ar": "75 مل",
+            "en": "75 ml",
+            "price_delta": 120
+          },
+          {
+            "ar": "100 مل",
+            "en": "100 ml",
+            "price_delta": 180
+          }
+        ]
+      }
+    ],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-EDP-008",
+    "name_ar": "ذهب مكتوم Extrait",
+    "name_en": "Muted Gold Extrait",
+    "category": "عطور نيش فاخرة",
+    "brand": "Maison Amber",
+    "price": 790,
+    "sale_price": null,
+    "quantity": 7,
+    "image": "https://images.pexels.com/photos/724635/pexels-photo-724635.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "إكستره ذهبي مكتوم بقاعدة عنبرية ناعمة.",
+    "description_en": "A muted-gold extrait grounded in soft amber.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.35,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-OUD-001",
+    "name_ar": "دهن عود الكثبان",
+    "name_en": "Dunes Oud Oil",
+    "category": "عطور شرقية وعود",
+    "brand": "Dunes of Oud",
+    "price": 890,
+    "sale_price": 790,
+    "quantity": 15,
+    "image": "https://images.pexels.com/photos/3738342/pexels-photo-3738342.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "دهن عود تجريبي برائحة دافئة وعميقة للمناسبات الخاصة.",
+    "description_en": "A demo oud oil with warm, deep character for formal evenings.",
+    "options": [
+      {
+        "name_ar": "الحجم",
+        "name_en": "Size",
+        "values": [
+          {
+            "ar": "3 مل",
+            "en": "3 ml",
+            "price_delta": 0
+          },
+          {
+            "ar": "6 مل",
+            "en": "6 ml",
+            "price_delta": 280
+          },
+          {
+            "ar": "12 مل",
+            "en": "12 ml",
+            "price_delta": 520
+          }
+        ]
+      }
+    ],
+    "product_type": "product",
+    "weight": 0.12,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-OUD-002",
+    "name_ar": "عود مجلس المساء",
+    "name_en": "Evening Majlis Oud",
+    "category": "عطور شرقية وعود",
+    "brand": "Dunes of Oud",
+    "price": 540,
+    "sale_price": null,
+    "quantity": 22,
+    "image": "https://images.pexels.com/photos/4202325/pexels-photo-4202325.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "عطر عود للمجلس بطابع شرقي هادئ.",
+    "description_en": "An oud fragrance for the majlis with a quiet oriental tone.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.3,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-OUD-003",
+    "name_ar": "خشب العود المدخن",
+    "name_en": "Smoked Agarwood",
+    "category": "عطور شرقية وعود",
+    "brand": "Dunes of Oud",
+    "price": 610,
+    "sale_price": 520,
+    "quantity": 0,
+    "image": "https://images.pexels.com/photos/4207785/pexels-photo-4207785.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "تركيبة عود مدخنة للارتداء المسائي. (نفد مخزون تجريبي)",
+    "description_en": "A smoked agarwood composition for evening wear. (Demo out of stock)",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.3,
+    "require_shipping": true,
+    "status": "out"
+  },
+  {
+    "sku": "NOIR-OUD-004",
+    "name_ar": "راتنج العود الناعم",
+    "name_en": "Soft Oud Resin",
+    "category": "عطور شرقية وعود",
+    "brand": "Maison Amber",
+    "price": 480,
+    "sale_price": null,
+    "quantity": 19,
+    "image": "https://images.pexels.com/photos/4207891/pexels-photo-4207891.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "عود ناعم بلمسة راتنجية مناسبة للاستخدام اليومي الفاخر.",
+    "description_en": "A soft resinous oud suited to refined daily wear.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.28,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-INC-001",
+    "name_ar": "بخور صندل المجلس",
+    "name_en": "Majlis Sandalwood Incense",
+    "category": "بخور ومباخر",
+    "brand": "Dunes of Oud",
+    "price": 160,
+    "sale_price": 135,
+    "quantity": 50,
+    "image": "https://images.pexels.com/photos/4202325/pexels-photo-4202325.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "أعواد بخور صندل برائحة دافئة للمجلس.",
+    "description_en": "Sandalwood incense sticks with a warm majlis character.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.2,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-INC-002",
+    "name_ar": "بخور عنبر المساء",
+    "name_en": "Evening Amber Incense",
+    "category": "بخور ومباخر",
+    "brand": "Maison Amber",
+    "price": 175,
+    "sale_price": null,
+    "quantity": 40,
+    "image": "https://images.pexels.com/photos/4207785/pexels-photo-4207785.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "بخور عنبري هادئ لإضفاء حضور ليلي ناعم.",
+    "description_en": "Quiet amber incense for a soft evening presence.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.2,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-INC-003",
+    "name_ar": "بخور العود الخفيف",
+    "name_en": "Light Oud Incense",
+    "category": "بخور ومباخر",
+    "brand": "Dunes of Oud",
+    "price": 190,
+    "sale_price": 160,
+    "quantity": 0,
+    "image": "https://images.pexels.com/photos/4207891/pexels-photo-4207891.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "بخور عود خفيف للاستخدام اليومي. (نفد مخزون تجريبي)",
+    "description_en": "A light oud incense for daily use. (Demo out of stock)",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.2,
+    "require_shipping": true,
+    "status": "out"
+  },
+  {
+    "sku": "NOIR-GFT-001",
+    "name_ar": "طقم هدية نوار الثلاثي",
+    "name_en": "Noir Trio Gift Set",
+    "category": "هدايا فاخرة وأطقم",
+    "brand": "Atelier Noir",
+    "price": 980,
+    "sale_price": 860,
+    "quantity": 14,
+    "image": "https://images.pexels.com/photos/264547/pexels-photo-264547.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "طقم هدية يضم ثلاث عينات فاخرة بتغليف تحريري هادئ.",
+    "description_en": "A gift trio of refined samples in quiet editorial packaging.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.9,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-GFT-002",
+    "name_ar": "طقم كثبان للمناسبات",
+    "name_en": "Dunes Occasion Set",
+    "category": "هدايا فاخرة وأطقم",
+    "brand": "Dunes of Oud",
+    "price": 1120,
+    "sale_price": null,
+    "quantity": 10,
+    "image": "https://images.pexels.com/photos/1666065/pexels-photo-1666065.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "طقم شرقي يجمع عودًا وبخورًا في علبة واحدة.",
+    "description_en": "An oriental set pairing oud and incense in one presentation.",
+    "options": [],
+    "product_type": "product",
+    "weight": 1.1,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-GFT-003",
+    "name_ar": "طقم ميزون أمبر الثنائي",
+    "name_en": "Maison Amber Duo Set",
+    "category": "هدايا فاخرة وأطقم",
+    "brand": "Maison Amber",
+    "price": 860,
+    "sale_price": 749,
+    "quantity": 16,
+    "image": "https://images.pexels.com/photos/5632397/pexels-photo-5632397.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "طقم ثنائي عنبري مناسب للإهداء الرسمي.",
+    "description_en": "An amber duo set suited to formal gifting.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.85,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-ACC-001",
+    "name_ar": "مبخرة رمل وذهب",
+    "name_en": "Sable & Gold Burner",
+    "category": "إكسسوارات عطرية منزلية",
+    "brand": "Sable & Gold",
+    "price": 320,
+    "sale_price": null,
+    "quantity": 25,
+    "image": "https://images.pexels.com/photos/4202325/pexels-photo-4202325.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "مبخرة منزلية بتشطيب رملي وذهبي مكتوم.",
+    "description_en": "A home burner with soft sand and muted gold finish.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.7,
+    "require_shipping": true,
+    "status": "sale"
+  },
+  {
+    "sku": "NOIR-ACC-002",
+    "name_ar": "حامل عود أتيليه",
+    "name_en": "Atelier Incense Stand",
+    "category": "إكسسوارات عطرية منزلية",
+    "brand": "Atelier Noir",
+    "price": 210,
+    "sale_price": 179,
+    "quantity": 30,
+    "image": "https://images.pexels.com/photos/4207785/pexels-photo-4207785.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "description_ar": "حامل عود أنيق للاستخدام المنزلي اليومي.",
+    "description_en": "An elegant incense stand for everyday home use.",
+    "options": [],
+    "product_type": "product",
+    "weight": 0.4,
+    "require_shipping": true,
+    "status": "sale"
+  }
+]

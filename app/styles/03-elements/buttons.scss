@@ -1,0 +1,96 @@
+/* NOIR Architectural Buttons */
+.noir-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.65rem 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border-radius: 2px;
+  border: 1px solid var(--noir-btn-bg, #171717);
+  background-color: var(--noir-btn-bg, #171717);
+  color: var(--noir-btn-text, #FFFFFF);
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease, opacity 220ms ease;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background-color: #2B2A28;
+    border-color: #2B2A28;
+  }
+
+  &:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: var(--noir-ink, #171717);
+    border-color: var(--noir-charcoal, #171717);
+
+    &:hover:not(:disabled) {
+      background-color: var(--noir-charcoal, #171717);
+      color: var(--noir-white, #FFFFFF);
+    }
+  }
+
+  &--ivory {
+    background-color: var(--noir-ivory, #F6F2EB);
+    color: var(--noir-charcoal, #171717);
+    border-color: var(--noir-ivory, #F6F2EB);
+
+    &:hover:not(:disabled) {
+      background-color: var(--noir-sand, #DCD1C0);
+      border-color: var(--noir-sand, #DCD1C0);
+    }
+  }
+
+  &--ghost-light {
+    background-color: transparent;
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.72);
+
+    &:hover:not(:disabled) {
+      background-color: #FFFFFF;
+      color: #171717;
+      border-color: #FFFFFF;
+    }
+  }
+}
+
+/* Salla Button Web Component Integration */
+.s-button-btn {
+  border-radius: 2px !important;
+  font-weight: 500;
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+}
+
+.btn--primary,
+.s-button-primary {
+  background-color: var(--noir-btn-bg, #171717) !important;
+  border-color: var(--noir-btn-bg, #171717) !important;
+  color: var(--noir-btn-text, #FFFFFF) !important;
+}
+
+.btn--outline-primary {
+  border-radius: 2px;
+  border: 1px solid var(--noir-charcoal, #171717);
+  color: var(--noir-ink, #171717);
+  background: transparent;
+  padding: 0.55rem 1.35rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+
+  &:hover {
+    background: var(--noir-charcoal, #171717);
+    color: #FFFFFF;
+  }
+}
+
+.s-button-btn.btn--rounded-full,
+.btn--rounded-full {
+  border-radius: 2px !important;
+}

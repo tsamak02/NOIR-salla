@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "niche-fragrances",
+    "name_ar": "عطور نيش فاخرة",
+    "name_en": "Luxury Niche Fragrances",
+    "description_ar": "مجموعة مختارة من عطور النيش ذات التركيبات المتقنة والشخصيات المتفردة، مصممة لعشاق العطر الباحث عن بصمة خاصة.",
+    "description_en": "A curated edit of niche fragrances with precise compositions and distinctive characters for those seeking a personal signature.",
+    "image": "https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "slug": "oriental-oud",
+    "name_ar": "عطور شرقية وعود",
+    "name_en": "Oriental & Oud",
+    "description_ar": "عطور شرقية ودهن عود بلمسات دافئة وعميقة، مستوحاة من تراث الجزيرة العربية برؤية معاصرة.",
+    "description_en": "Oriental compositions and oud oils with warm depth, inspired by Arabian heritage in a contemporary register.",
+    "image": "https://images.pexels.com/photos/3738342/pexels-photo-3738342.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "slug": "incense-burners",
+    "name_ar": "بخور ومباخر",
+    "name_en": "Incense & Burners",
+    "description_ar": "بخور فاخر ومباخر أنيقة تضيف حضورًا حسيًا للمجلس والمساحات الخاصة.",
+    "description_en": "Refined incense and burners that lend a sensorial presence to reception rooms and private spaces.",
+    "image": "https://images.pexels.com/photos/4202325/pexels-photo-4202325.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "slug": "luxury-gift-sets",
+    "name_ar": "هدايا فاخرة وأطقم",
+    "name_en": "Luxury Gifts & Sets",
+    "description_ar": "أطقم هدايا متناسقة جاهزة للتقديم في المناسبات الخاصة، بتغليف هادئ وهوية تحريرية.",
+    "description_en": "Coordinated gift sets ready for formal occasions, with quiet packaging and an editorial finish.",
+    "image": "https://images.pexels.com/photos/264547/pexels-photo-264547.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "slug": "home-fragrance-accessories",
+    "name_ar": "إكسسوارات عطرية منزلية",
+    "name_en": "Home Fragrance Accessories",
+    "description_ar": "إكسسوارات عطرية منزلية مختارة لإكمال طقوس العطر داخل البيت بأناقة عملية.",
+    "description_en": "Selected home fragrance accessories that complete daily scent rituals with practical elegance.",
+    "image": "https://images.pexels.com/photos/4207785/pexels-photo-4207785.jpeg?auto=compress&cs=tinysrgb&w=800"
+  }
+]

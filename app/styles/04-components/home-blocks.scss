@@ -1,0 +1,42 @@
+.noir-home-section {
+  padding-block: clamp(3rem, 5.5vw, 5.5rem);
+
+  &--compact {
+    padding-block: clamp(2rem, 3.5vw, 3.25rem);
+  }
+}
+
+.s-block {
+  margin-top: 0;
+}
+
+/* Salla CountDown inside NOIR Flash Discounts */
+.noir-countdown salla-count-down {
+  display: inline-flex;
+}
+
+.noir-countdown .s-count-down-list {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.noir-countdown .s-count-down-item {
+  min-width: 54px;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--noir-sand, #DCD1C0);
+  background-color: var(--noir-white, #FFFFFF);
+  border-radius: 2px;
+  text-align: center;
+}
+
+.noir-countdown .s-count-down-item-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--noir-ink, #171717);
+}
+
+.noir-countdown .s-count-down-item-label {
+  font-size: 10px;
+  color: var(--noir-muted, #77736C);
+}

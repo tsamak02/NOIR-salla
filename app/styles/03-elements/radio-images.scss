@@ -1,0 +1,67 @@
+.radio-images {
+  &__label {
+    @apply inline-block mb-0.5 cursor-pointer overflow-hidden h-24 md:h-20 w-full;
+    border-radius: 2px;
+    border: 1px solid var(--noir-sand, #DCD1C0);
+  }
+
+  &__badge {
+    @apply block absolute bottom-10 left-1/2 -translate-x-1/2 px-2 text-white whitespace-nowrap text-xs;
+    background-color: #8B2626;
+    border-radius: 2px;
+  }
+
+  input[type='radio'] {
+    display: none;
+
+    + label {
+      position: relative;
+
+      &:after {
+        content: '\ea9d';
+        font-family: 'sallaicons' !important;
+        background: #ffffff;
+        border-radius: 2px;
+        top: 50%;
+        left: 50%;
+        width: 22px;
+        height: 22px;
+        font-size: 14px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5);
+        transition: transform 0.25s ease, opacity 0.25s ease;
+      }
+
+      &:before {
+        content: '';
+        background-color: #171717;
+        opacity: 0;
+        position: absolute;
+        inset: 0;
+        transition: opacity 0.25s ease;
+      }
+    }
+
+    &:checked + label {
+      border-color: var(--noir-charcoal, #171717);
+
+      &:after {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+      }
+
+      &:before {
+        opacity: 0.24;
+      }
+    }
+
+    &:disabled + label {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+  }
+}

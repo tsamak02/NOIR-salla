@@ -1,0 +1,15 @@
+[dir='ltr'] {
+  .with-arrow .sicon-keyboard_arrow_left:before,
+  nav .sicon-keyboard_arrow_left:before,
+  .sub-menu .has-children > a:after {
+    content: '\e96c';
+  }
+
+  .s-breadcrumb-arrow svg {
+    transform: scaleX(-1);
+  }
+
+  .noir-flip-ltr {
+    transform: scaleX(-1);
+  }
+}

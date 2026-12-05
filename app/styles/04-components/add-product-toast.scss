@@ -1,0 +1,27 @@
+.s-add-product-toast {
+  position: fixed;
+  inset-inline-end: 1.25rem;
+  bottom: calc(1.25rem + var(--twilight-bottom-inset, 0px));
+  z-index: 230;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 280px;
+  max-width: 380px;
+  padding: 0.875rem 1rem;
+  background-color: var(--noir-charcoal, #171717);
+  color: var(--noir-ivory, #F6F2EB);
+  border: 1px solid var(--noir-gold, #AA9168);
+  border-radius: 2px;
+  box-shadow: 0 16px 36px rgba(23, 23, 23, 0.22);
+  transform: translateY(16px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease, transform 220ms ease;
+
+  &--visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}

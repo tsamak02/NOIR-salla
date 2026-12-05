@@ -1,0 +1,42 @@
+/* NOIR Design System Tokens — Luxury Editorial Minimalism */
+$main-color: var(--color-primary);
+$main-text-color: var(--noir-ink, #171717);
+
+:root {
+  --noir-charcoal: #171717;
+  --noir-ivory: #F6F2EB;
+  --noir-sand: #DCD1C0;
+  --noir-gold: #AA9168;
+  --noir-white: #FFFFFF;
+  --noir-muted: #77736C;
+
+  --noir-bg: #FFFFFF;
+  --noir-surface: #F6F2EB;
+  --noir-ink: #171717;
+  --noir-accent: #AA9168;
+  --noir-btn-bg: #171717;
+  --noir-btn-text: #FFFFFF;
+
+  /* Salla Twilight Web Component design tokens */
+  --s-radius: 2px;
+  --color-primary: var(--noir-charcoal);
+  --color-primary-dark: #0D0D0D;
+  --color-primary-reverse: #FFFFFF;
+
+  --infinte-color: #DCD1C0;
+  --main-text-color: var(--noir-ink);
+  --main-text-color-dark: #171717;
+  --color-text: #77736C;
+  --bg-gray: #F6F2EB;
+  --color-grey: #F6F2EB;
+  --color-light-grey: #EAE4D8;
+
+  --noir-font-display: var(--font-main), 'Iowan Old Style', Georgia, serif;
+  --font-sm: 0.875rem;
+  --mm-ocd-width: calc(100% - 51px);
+
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--app-safe-area-top, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--app-safe-area-bottom, 0px));
+  --flow-safe-top: max(0px, env(safe-area-inset-top, 0px) - var(--app-safe-area-top, 0px));
+  --flow-safe-bottom: max(0px, env(safe-area-inset-bottom, 0px) - var(--app-safe-area-bottom, 0px));
+}

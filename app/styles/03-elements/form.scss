@@ -1,0 +1,41 @@
+.form-label {
+  @apply block text-xs uppercase tracking-wider font-semibold mb-2;
+  color: var(--noir-ink, #171717);
+}
+
+.form-input,
+.s-form-control {
+  @apply w-full h-11 text-sm transition-colors duration-200;
+  background-color: var(--noir-white, #FFFFFF);
+  border: 1px solid var(--noir-sand, #DCD1C0);
+  border-radius: 2px;
+  color: var(--noir-ink, #171717);
+  padding-inline: 14px;
+  appearance: none;
+  -webkit-appearance: none;
+
+  &:focus {
+    outline: none;
+    border-color: var(--noir-charcoal, #171717);
+  }
+}
+
+textarea.form-input {
+  @apply h-24 py-3;
+}
+
+.has-error {
+  border-color: #8B2626 !important;
+}
+
+.has-success {
+  border-color: #2E6F40 !important;
+}
+
+@media screen and (max-width: 768px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}

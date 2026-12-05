@@ -1,0 +1,39 @@
+.s-comments-product {
+  border-top: 1px solid var(--noir-sand, #DCD1C0);
+  border-bottom: 1px solid var(--noir-sand, #DCD1C0);
+  padding-block: 3rem;
+
+  .s-comments-container {
+    @apply container;
+  }
+}
+
+.s-reviews-swiper-slide {
+  border: 1px solid var(--noir-sand, #DCD1C0);
+  background-color: var(--noir-white, #FFFFFF);
+  border-radius: 2px;
+}
+
+#main-content salla-rating-stars,
+#main-content salla-rating-stars .s-rating-stars-wrapper {
+  display: inline-flex !important;
+  width: auto !important;
+  justify-content: flex-start !important;
+  align-items: center;
+  gap: 2px;
+}
+
+#main-content salla-rating-stars .s-rating-stars-btn-star {
+  padding-inline: 0;
+}
+
+#main-content salla-rating-stars .s-rating-stars-btn-star svg {
+  width: 14px;
+  height: 15px;
+}
+
+#main-content salla-rating-stars .s-rating-stars-reviews {
+  margin-inline-start: 6px !important;
+  font-size: 0.75rem;
+  color: var(--noir-muted, #77736C);
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "name_ar": "عرض منتصف الليل",
+    "name_en": "Midnight Edit Offer",
+    "products": [
+      "NOIR-EDP-001",
+      "NOIR-EDP-005",
+      "NOIR-EDP-007"
+    ],
+    "discount_percent": 15,
+    "starts_at": "2026-12-04T09:53:09.235258+00:00",
+    "ends_at": "2026-12-15T09:53:09.235258+00:00",
+    "note": "Timed promo for Flash Discounts block testing"
+  },
+  {
+    "name_ar": "عرض أطقم الهدايا",
+    "name_en": "Gift Sets Edit",
+    "products": [
+      "NOIR-GFT-001",
+      "NOIR-GFT-003"
+    ],
+    "discount_percent": 12,
+    "starts_at": "2026-12-05T03:53:09.235258+00:00",
+    "ends_at": "2026-12-12T09:53:09.235258+00:00",
+    "note": "Second timed promo with real end date"
+  }
+]

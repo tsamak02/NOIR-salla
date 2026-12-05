@@ -1,0 +1,27 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+@import "./app.scss";
+
+[dir="rtl"] {
+  --font-main: var(--font-ar);
+}
+
+body {
+  font-family: var(--font-main);
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body.menu-opened,
+body.modal-is-open {
+  overflow: hidden;
+}
+
+.app-inner {
+  background-color: var(--noir-bg, #FFFFFF);
+  color: var(--noir-ink, #171717);
+  overflow-x: clip;
+}

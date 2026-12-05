@@ -1,0 +1,255 @@
+html {
+  scroll-behavior: smooth;
+}
+
+html body {
+  padding-bottom: var(--app-safe-area-bottom, 0px);
+}
+
+.cursor-pointer * {
+  pointer-events: none;
+}
+
+.flip-x {
+  transform: scaleX(-1);
+}
+
+input[type='file'] {
+  display: none;
+}
+
+.text-start {
+  @apply rtl:text-right ltr:text-left;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+.unicode {
+  unicode-bidi: plaintext;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Editorial Hairline Rule */
+.noir-divider {
+  border-color: var(--noir-sand, #DCD1C0);
+}
+
+.noir-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--noir-eyebrow-color, #755E3B);
+}
+
+[data-surface='dark'] .noir-eyebrow,
+.noir-footer--dark .noir-eyebrow,
+.bg-noir-charcoal .noir-eyebrow {
+  color: var(--noir-gold, #AA9168);
+}
+
+.bg-noir-surface {
+  --noir-muted: #64605A;
+}
+
+[dir='rtl'] .noir-eyebrow {
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.noir-section-title {
+  font-family: var(--noir-font-display, var(--font-main));
+  font-weight: 500;
+  color: var(--noir-ink, #171717);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.noir-section-subtitle {
+  color: var(--noir-muted, #77736C);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+/* Salla Web Components Containment & Clean Stacking */
+salla-modal:not(.hydrated) {
+  display: none;
+}
+
+salla-slider,
+salla-advertisement {
+  display: block;
+}
+
+salla-offer-modal,
+salla-login-modal,
+salla-scopes {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+}
+
+salla-localization-modal {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 210;
+}
+
+@media (max-width: 767px) {
+  .s-modal-container {
+    @apply z-[999];
+  }
+
+  .s-modal-body {
+    bottom: 15px;
+  }
+
+  .s-search-modal .s-modal-body {
+    background-color: #ffffff;
+    margin: 0;
+    max-width: 100%;
+    transform: none;
+    border-radius: 0;
+    bottom: 0;
+  }
+}
+
+/* Skeleton Fade */
+@keyframes s-skeleton-pulse-fade {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.s-skeleton-pulse {
+  animation: s-skeleton-pulse-fade 1.5s ease-in-out infinite !important;
+  transform: none !important;
+  background-color: #EFEAE1 !important;
+}
+
+.s-skeleton-slider-image {
+  height: 400px !important;
+}
+
+@media (max-width: 767px) {
+  .s-skeleton-detail-images .s-skeleton-slider-thumbs {
+    display: none !important;
+  }
+}
+
+/* Video Facade inside descriptions */
+.video-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 1px solid var(--noir-sand, #DCD1C0);
+  overflow: hidden;
+  background: #171717;
+  cursor: pointer;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: 60px;
+    height: 44px;
+    translate: -50% -50%;
+    background: rgba(23, 23, 23, 0.85);
+    border: 1px solid #AA9168;
+    border-radius: 2px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F6F2EB'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E");
+    background-position: center;
+    background-size: 22px;
+    background-repeat: no-repeat;
+  }
+}
+
+/* Content body typography */
+.content-entry,
+.product__description {
+  color: var(--noir-ink, #171717);
+  line-height: 1.85;
+
+  p {
+    margin-bottom: 1rem;
+  }
+
+  ul,
+  ol {
+    padding-inline-start: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  ul li {
+    list-style: disc;
+  }
+
+  ol li {
+    list-style: decimal;
+  }
+
+  a {
+    color: var(--noir-gold, #AA9168);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+/* Collapse animation via CSS grid */
+.collapse-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 240ms ease-out, opacity 240ms ease-out;
+
+  > * {
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  &.is-closed {
+    overflow: hidden;
+  }
+
+  &.is-opened {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+}
+
+.flex-center {
+  @apply flex justify-center items-center;
+}
+
+.center-between {
+  @apply flex justify-between items-center;
+}

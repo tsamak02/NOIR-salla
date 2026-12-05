@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" fill="none">
+  <rect width="320" height="180" fill="#F6F2EB"/>
+  <rect x="118" y="16" width="84" height="9" rx="2" fill="#171717"/>
+  <rect x="20" y="38" width="134" height="124" fill="#1D1B19"/>
+  <rect x="34" y="114" width="44" height="5" rx="1" fill="#AA9168"/>
+  <rect x="34" y="125" width="90" height="9" rx="1" fill="#F6F2EB"/>
+  <rect x="34" y="140" width="60" height="5" rx="1" fill="#D5CDC0" opacity="0.6"/>
+  <rect x="64" y="54" width="46" height="42" stroke="#AA9168" stroke-width="1.5"/>
+  <line x1="87" y1="54" x2="87" y2="96" stroke="#AA9168" stroke-width="1.5"/>
+
+  <rect x="166" y="38" width="134" height="124" fill="#2A2622"/>
+  <rect x="180" y="114" width="44" height="5" rx="1" fill="#AA9168"/>
+  <rect x="180" y="125" width="90" height="9" rx="1" fill="#F6F2EB"/>
+  <rect x="180" y="140" width="60" height="5" rx="1" fill="#D5CDC0" opacity="0.6"/>
+  <rect x="210" y="54" width="46" height="42" stroke="#AA9168" stroke-width="1.5"/>
+  <line x1="233" y1="54" x2="233" y2="96" stroke="#AA9168" stroke-width="1.5"/>
+</svg>

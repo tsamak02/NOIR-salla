@@ -1,0 +1,23 @@
+.options-panel,
+.options-plain {
+  border-top: 1px solid var(--noir-sand, #DCD1C0);
+  padding-top: 1rem;
+}
+
+.s-product-options-wrapper {
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.s-product-options-option-container {
+  @apply last:mb-0;
+}
+
+.s-product-options-option-content {
+  overflow: visible;
+}
+
+.s-product-options-colors-wrapper {
+  @apply flex flex-wrap gap-3;
+}

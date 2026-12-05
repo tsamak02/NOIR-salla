@@ -1,0 +1,56 @@
+[
+  {
+    "label": "Demo Content",
+    "name_ar": "زائر تجريبي أ",
+    "name_en": "Demo Visitor A",
+    "quote_ar": "[Demo Content] تجربة تصفّح هادئة وتفاصيل المنتج واضحة دون ازدحام بصري.",
+    "quote_en": "[Demo Content] A calm browsing experience with clear product detail and no visual clutter.",
+    "rating": 5,
+    "avatar_note": "No real person likeness — use monogram or abstract mark only"
+  },
+  {
+    "label": "Demo Content",
+    "name_ar": "زائر تجريبي ب",
+    "name_en": "Demo Visitor B",
+    "quote_ar": "[Demo Content] أقسام الرئيسية مترابطة وتعكس هوية فاخرة متسقة.",
+    "quote_en": "[Demo Content] Home sections feel connected and consistently luxury-led.",
+    "rating": 5,
+    "avatar_note": "No real person likeness — use monogram or abstract mark only"
+  },
+  {
+    "label": "Demo Content",
+    "name_ar": "زائر تجريبي ج",
+    "name_en": "Demo Visitor C",
+    "quote_ar": "[Demo Content] خيارات الحجم والأسعار المخفضة تظهر بشكل مفهوم في بطاقة المنتج.",
+    "quote_en": "[Demo Content] Size options and sale prices read clearly on the product card.",
+    "rating": 4,
+    "avatar_note": "No real person likeness — use monogram or abstract mark only"
+  },
+  {
+    "label": "Demo Content",
+    "name_ar": "زائر تجريبي د",
+    "name_en": "Demo Visitor D",
+    "quote_ar": "[Demo Content] مقالات المدونة تضيف عمقاً تحريريًا يناسب دار عطور.",
+    "quote_en": "[Demo Content] Blog pieces add editorial depth suited to a fragrance house.",
+    "rating": 5,
+    "avatar_note": "No real person likeness — use monogram or abstract mark only"
+  },
+  {
+    "label": "Demo Content",
+    "name_ar": "زائر تجريبي هـ",
+    "name_en": "Demo Visitor E",
+    "quote_ar": "[Demo Content] ألوان الفحم والعاج والذهب المكتوم متناسقة عبر الصفحة.",
+    "quote_en": "[Demo Content] Charcoal, ivory, and muted gold stay consistent across the page.",
+    "rating": 5,
+    "avatar_note": "No real person likeness — use monogram or abstract mark only"
+  },
+  {
+    "label": "Demo Content",
+    "name_ar": "زائر تجريبي و",
+    "name_en": "Demo Visitor F",
+    "quote_ar": "[Demo Content] قسم العروض السريعة مفيد لاختبار الخصومات المؤقتة في الثيم.",
+    "quote_en": "[Demo Content] Flash offers help validate timed discounts inside the theme.",
+    "rating": 4,
+    "avatar_note": "No real person likeness — use monogram or abstract mark only"
+  }
+]

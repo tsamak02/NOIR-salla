@@ -1,0 +1,15 @@
+.breadcrumbs {
+  @apply w-full py-4 text-xs;
+  color: var(--noir-muted, #77736C);
+
+  .s-breadcrumb-wrapper {
+    @apply flex flex-wrap items-center gap-1.5;
+  }
+
+  a {
+    color: var(--noir-muted, #77736C);
+    &:hover {
+      color: var(--noir-ink, #171717);
+    }
+  }
+}
