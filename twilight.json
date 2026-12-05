@@ -31,27 +31,21 @@
       "id": "header",
       "icon": "sicon-add_row_before",
       "type": "header",
-      "label": "⬆️ الهيدر (Header) — صفحة مستقلة: الشعار والقائمة والإعلانات"
+      "label": "رأس الصفحة"
     },
     {
       "id": "footer",
       "icon": "sicon-add_row_after",
       "type": "footer",
-      "label": "⬇️ الفوتر (Footer) — صفحة مستقلة: الشعار والروابط والدفع"
+      "label": "تذييل الصفحة"
     }
   ],
   "settings": [
     {
       "type": "static",
       "format": "title",
-      "id": "noir_header_footer_guide",
-      "value": "📍 أين أعدّل الهيدر والفوتر والشعار؟ اضغط أيقونة لوحة الألوان 🎨 في المحرر، ثم اختر تبويب ⬆️ الهيدر أو ⬇️ الفوتر — لهما صفحتان منفصلتان بهما كل خيارات الشعار والقائمة والإعلانات والروابط. (أما ما تراه في الصفحة الرئيسية فهو عناصر الصفحة فقط وليس الهيدر/الفوتر)"
-    },
-    {
-      "type": "static",
-      "format": "title",
       "id": "noir_brand_section",
-      "value": "الهوية البصرية ونظام التصميم — NOIR"
+      "value": "<div class='rounded-lg' style='background-color:#AA9168;color:#171717;display:flex;justify-content:center;align-items:center;padding:14px 16px;margin-bottom:16px;flex-direction:column;gap:6px;'><strong style='font-size:15px;'>الهوية البصرية</strong><span style='font-size:12px;opacity:.9;'>الألوان · الخطوط · بطاقات المنتجات · الجوال</span></div>"
     },
     {
       "id": "noir_primary_color",
@@ -177,8 +171,10 @@
       "type": "static",
       "format": "title",
       "id": "noir_header_section",
-      "value": "خيارات رأس الصفحة (Header)",
-      "groups": ["header"]
+      "value": "<div class='rounded-lg' style='background-color:#171717;color:#F6F2EB;display:flex;justify-content:center;align-items:center;padding:14px 16px;margin-bottom:16px;flex-direction:column;gap:6px;'><strong style='font-size:15px;'>رأس الصفحة</strong><span style='font-size:12px;opacity:.85;'>الشعار · القائمة · الإعلانات · ألوان الهيدر</span></div>",
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_layout",
@@ -213,7 +209,9 @@
           "key": "header-layout-minimal"
         }
       ],
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_is_sticky",
@@ -225,7 +223,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_show_announcement",
@@ -237,7 +237,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_announcement_fallback",
@@ -255,7 +257,9 @@
           "value": true
         }
       ],
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_bg_color",
@@ -265,7 +269,9 @@
       "label": "لون خلفية الهيدر",
       "value": "#FFFFFF",
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_text_color",
@@ -275,7 +281,9 @@
       "label": "لون نصوص وأيقونات الهيدر",
       "value": "#171717",
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_logo_position",
@@ -309,7 +317,9 @@
           "key": "logo-pos-center"
         }
       ],
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_logo_size",
@@ -343,7 +353,9 @@
           "key": "logo-size-lg"
         }
       ],
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_logo_image",
@@ -354,7 +366,9 @@
       "description": "ارفع صورة الشعار (PNG / SVG / WebP) من جهازك. يتجاوز شعار إعدادات المتجر العام في الهيدر فقط. إذا تُرك فارغاً يتم استخدام شعار لوحة تحكم سلة (إعدادات المتجر ← الشعار).",
       "value": "",
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_logo_url",
@@ -365,7 +379,9 @@
       "description": "يمكنك لصق رابط مباشر لصورة الشعار إذا لم ترفعها من الجهاز. الأولوية: الصورة المرفوعة ← الرابط ← شعار المتجر العام.",
       "value": "",
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_menu_style",
@@ -399,7 +415,9 @@
           "key": "menu-style-drawer"
         }
       ],
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_show_search",
@@ -410,7 +428,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_show_account",
@@ -421,7 +441,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_show_wishlist",
@@ -432,7 +454,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_show_cart",
@@ -443,7 +467,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "important_links",
@@ -454,7 +480,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "id": "header_show_switchers",
@@ -466,7 +494,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["header"]
+      "groups": [
+        "header"
+      ]
     },
     {
       "type": "static",
@@ -962,8 +992,10 @@
       "type": "static",
       "format": "title",
       "id": "noir_footer_section",
-      "value": "خيارات تذييل الصفحة (Footer)",
-      "groups": ["footer"]
+      "value": "<div class='rounded-lg' style='background-color:#171717;color:#F6F2EB;display:flex;justify-content:center;align-items:center;padding:14px 16px;margin-bottom:16px;flex-direction:column;gap:6px;'><strong style='font-size:15px;'>تذييل الصفحة</strong><span style='font-size:12px;opacity:.85;'>الشعار · الروابط · الدفع · التواصل</span></div>",
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_layout",
@@ -997,7 +1029,9 @@
           "key": "footer-layout-centered"
         }
       ],
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_is_dark",
@@ -1008,7 +1042,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_bg_color",
@@ -1018,7 +1054,9 @@
       "label": "لون خلفية الفوتر",
       "value": "#171717",
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_text_color",
@@ -1028,7 +1066,9 @@
       "label": "لون نصوص الفوتر",
       "value": "#F6F2EB",
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_about_text",
@@ -1039,7 +1079,9 @@
       "description": "نص تعريفي للدار أو المتجر يظهر في الفوتر (يستخدم وصف المتجر الرسمي إذا تُرك فارغاً).",
       "value": "",
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_show_social",
@@ -1050,7 +1092,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_show_payments",
@@ -1061,7 +1105,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_show_links",
@@ -1072,7 +1118,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_show_contacts",
@@ -1083,7 +1131,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_show_apps",
@@ -1094,7 +1144,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_show_logo",
@@ -1105,7 +1157,9 @@
       "value": true,
       "selected": true,
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_logo_image",
@@ -1116,7 +1170,9 @@
       "description": "ارفع صورة الشعار (PNG / SVG / WebP) من جهازك. مفيد إذا احتجت شعاراً فاتحاً على خلفية الفوتر الداكنة. إذا تُرك فارغاً يتم استخدام شعار لوحة تحكم سلة.",
       "value": "",
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "id": "footer_logo_url",
@@ -1127,7 +1183,9 @@
       "description": "الصق رابطاً مباشراً لصورة شعار الفوتر إذا لم ترفعه من الجهاز. الأولوية: الصورة المرفوعة ← الرابط ← شعار المتجر العام.",
       "value": "",
       "required": false,
-      "groups": ["footer"]
+      "groups": [
+        "footer"
+      ]
     },
     {
       "type": "static",
@@ -1311,8 +1369,8 @@
     {
       "key": "a1b2c3d4-1101-4000-8000-000000000001",
       "title": {
-        "ar": "NOIR — الواجهة الرئيسية التحريرية (Hero)",
-        "en": "NOIR — Editorial Hero"
+        "ar": "الواجهة الرئيسية",
+        "en": "Hero"
       },
       "icon": "sicon-image",
       "image": "/images/components/noir-hero.svg",
@@ -1396,13 +1454,41 @@
           "required": false,
           "value": [],
           "sources": [
-            { "label": "منتج", "key": "products", "value": "products" },
-            { "label": "تصنيف", "key": "categories", "value": "categories" },
-            { "label": "منتجات مع وسم", "key": "products_tags", "value": "products_tags" },
-            { "label": "ماركة تجارية", "key": "brands", "value": "brands" },
-            { "label": "صفحة تعريفية", "key": "pages", "value": "pages" },
-            { "label": "التخفيضات", "key": "offers_link", "value": "offers_link" },
-            { "label": "رابط خارجي", "key": "custom", "value": "custom" }
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "منتجات مع وسم",
+              "key": "products_tags",
+              "value": "products_tags"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
           ]
         },
         {
@@ -1425,11 +1511,31 @@
           "required": false,
           "value": [],
           "sources": [
-            { "label": "منتج", "key": "products", "value": "products" },
-            { "label": "تصنيف", "key": "categories", "value": "categories" },
-            { "label": "صفحة تعريفية", "key": "pages", "value": "pages" },
-            { "label": "التخفيضات", "key": "offers_link", "value": "offers_link" },
-            { "label": "رابط خارجي", "key": "custom", "value": "custom" }
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
           ]
         },
         {
@@ -1440,11 +1546,29 @@
           "label": "محاذاة النص",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "بداية السطر", "value": "start", "key": "hero-align-start" }],
+          "selected": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "hero-align-start"
+            }
+          ],
           "options": [
-            { "label": "بداية السطر", "value": "start", "key": "hero-align-start" },
-            { "label": "توسيط", "value": "center", "key": "hero-align-center" },
-            { "label": "نهاية السطر", "value": "end", "key": "hero-align-end" }
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "hero-align-start"
+            },
+            {
+              "label": "توسيط",
+              "value": "center",
+              "key": "hero-align-center"
+            },
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "hero-align-end"
+            }
           ]
         },
         {
@@ -1455,11 +1579,29 @@
           "label": "ارتفاع القسم",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "كبير تحريري (Large)", "value": "lg", "key": "hero-h-lg" }],
+          "selected": [
+            {
+              "label": "كبير تحريري (Large)",
+              "value": "lg",
+              "key": "hero-h-lg"
+            }
+          ],
           "options": [
-            { "label": "متوسط (Medium)", "value": "md", "key": "hero-h-md" },
-            { "label": "كبير تحريري (Large)", "value": "lg", "key": "hero-h-lg" },
-            { "label": "ملء الشاشة (Full Viewport)", "value": "fullscreen", "key": "hero-h-full" }
+            {
+              "label": "متوسط (Medium)",
+              "value": "md",
+              "key": "hero-h-md"
+            },
+            {
+              "label": "كبير تحريري (Large)",
+              "value": "lg",
+              "key": "hero-h-lg"
+            },
+            {
+              "label": "ملء الشاشة (Full Viewport)",
+              "value": "fullscreen",
+              "key": "hero-h-full"
+            }
           ]
         },
         {
@@ -1479,12 +1621,34 @@
           "label": "طبقة التعتيم على الصورة",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "تعتيم متوازن (35%)", "value": "35", "key": "hero-ov-35" }],
+          "selected": [
+            {
+              "label": "تعتيم متوازن (35%)",
+              "value": "35",
+              "key": "hero-ov-35"
+            }
+          ],
           "options": [
-            { "label": "بدون تعتيم", "value": "0", "key": "hero-ov-0" },
-            { "label": "خفيف (20%)", "value": "20", "key": "hero-ov-20" },
-            { "label": "متوازن (35%)", "value": "35", "key": "hero-ov-35" },
-            { "label": "عميق (55%)", "value": "55", "key": "hero-ov-55" }
+            {
+              "label": "بدون تعتيم",
+              "value": "0",
+              "key": "hero-ov-0"
+            },
+            {
+              "label": "خفيف (20%)",
+              "value": "20",
+              "key": "hero-ov-20"
+            },
+            {
+              "label": "متوازن (35%)",
+              "value": "35",
+              "key": "hero-ov-35"
+            },
+            {
+              "label": "عميق (55%)",
+              "value": "55",
+              "key": "hero-ov-55"
+            }
           ]
         },
         {
@@ -1495,11 +1659,29 @@
           "label": "موضع تركيز الصورة",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "منتصف (Center)", "value": "center", "key": "hero-pos-center" }],
+          "selected": [
+            {
+              "label": "منتصف (Center)",
+              "value": "center",
+              "key": "hero-pos-center"
+            }
+          ],
           "options": [
-            { "label": "منتصف (Center)", "value": "center", "key": "hero-pos-center" },
-            { "label": "أعلى (Top)", "value": "top", "key": "hero-pos-top" },
-            { "label": "أسفل (Bottom)", "value": "bottom", "key": "hero-pos-bottom" }
+            {
+              "label": "منتصف (Center)",
+              "value": "center",
+              "key": "hero-pos-center"
+            },
+            {
+              "label": "أعلى (Top)",
+              "value": "top",
+              "key": "hero-pos-top"
+            },
+            {
+              "label": "أسفل (Bottom)",
+              "value": "bottom",
+              "key": "hero-pos-bottom"
+            }
           ]
         }
       ]
@@ -1507,8 +1689,8 @@
     {
       "key": "a1b2c3d4-1102-4000-8000-000000000002",
       "title": {
-        "ar": "NOIR — التصنيفات المميزة",
-        "en": "NOIR — Featured Categories"
+        "ar": "التصنيفات المميزة",
+        "en": "Featured Categories"
       },
       "icon": "sicon-grid",
       "image": "/images/components/noir-featured-categories.svg",
@@ -1575,11 +1757,29 @@
           "label": "نمط العرض",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "لوحة تحريرية (Editorial Grid)", "value": "editorial", "key": "cat-style-ed" }],
+          "selected": [
+            {
+              "label": "لوحة تحريرية (Editorial Grid)",
+              "value": "editorial",
+              "key": "cat-style-ed"
+            }
+          ],
           "options": [
-            { "label": "لوحة تحريرية (Editorial Grid)", "value": "editorial", "key": "cat-style-ed" },
-            { "label": "موزاييك متباين (Mosaic)", "value": "mosaic", "key": "cat-style-mosaic" },
-            { "label": "شريط أفقي قابل للتمرير", "value": "rail", "key": "cat-style-rail" }
+            {
+              "label": "لوحة تحريرية (Editorial Grid)",
+              "value": "editorial",
+              "key": "cat-style-ed"
+            },
+            {
+              "label": "موزاييك متباين (Mosaic)",
+              "value": "mosaic",
+              "key": "cat-style-mosaic"
+            },
+            {
+              "label": "شريط أفقي قابل للتمرير",
+              "value": "rail",
+              "key": "cat-style-rail"
+            }
           ]
         },
         {
@@ -1605,13 +1805,13 @@
     {
       "key": "a1b2c3d4-1103-4000-8000-000000000003",
       "title": {
-        "ar": "NOIR — مميزات المتجر",
-        "en": "NOIR — Store Features"
+        "ar": "مميزات المتجر",
+        "en": "Store Features"
       },
       "icon": "sicon-check-circle",
       "image": "/images/components/noir-store-features.svg",
       "path": "home.noir-store-features",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -1706,13 +1906,13 @@
     {
       "key": "a1b2c3d4-1104-4000-8000-000000000004",
       "title": {
-        "ar": "NOIR — العروض المؤقتة",
-        "en": "NOIR — Flash Discounts"
+        "ar": "العروض المؤقتة",
+        "en": "Flash Discounts"
       },
       "icon": "sicon-discount-calculator",
       "image": "/images/components/noir-flash-discounts.svg",
       "path": "home.noir-flash-discounts",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -1779,13 +1979,13 @@
     {
       "key": "a1b2c3d4-1105-4000-8000-000000000005",
       "title": {
-        "ar": "NOIR — المنتجات المختارة",
-        "en": "NOIR — Featured Products"
+        "ar": "المنتجات المختارة",
+        "en": "Featured Products"
       },
       "icon": "sicon-star",
       "image": "/images/components/noir-featured-products.svg",
       "path": "home.noir-featured-products",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -1836,11 +2036,29 @@
           "label": "نمط العرض",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "شبكة متوازنة", "value": "grid", "key": "fp-style-grid" }],
+          "selected": [
+            {
+              "label": "شبكة متوازنة",
+              "value": "grid",
+              "key": "fp-style-grid"
+            }
+          ],
           "options": [
-            { "label": "شبكة متوازنة", "value": "grid", "key": "fp-style-grid" },
-            { "label": "منزلق تحريري (Carousel)", "value": "slider", "key": "fp-style-slider" },
-            { "label": "بروز منتج رئيسي + شبكة", "value": "spotlight", "key": "fp-style-spotlight" }
+            {
+              "label": "شبكة متوازنة",
+              "value": "grid",
+              "key": "fp-style-grid"
+            },
+            {
+              "label": "منزلق تحريري (Carousel)",
+              "value": "slider",
+              "key": "fp-style-slider"
+            },
+            {
+              "label": "بروز منتج رئيسي + شبكة",
+              "value": "spotlight",
+              "key": "fp-style-spotlight"
+            }
           ]
         },
         {
@@ -1866,8 +2084,8 @@
     {
       "key": "a1b2c3d4-1106-4000-8000-000000000006",
       "title": {
-        "ar": "NOIR — الأكثر مبيعاً أو مختارات التاجر",
-        "en": "NOIR — Best Sellers"
+        "ar": "الأكثر مبيعاً",
+        "en": "Best Sellers"
       },
       "icon": "sicon-trophy",
       "image": "/images/components/noir-best-sellers.svg",
@@ -1893,10 +2111,24 @@
           "description": "اختر مصدر المبيعات الرسمي من سلة أو منتجات يختارها التاجر يدوياً.",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "الأكثر مبيعاً رسمياً (Salla Sales)", "value": "sales", "key": "bs-mode-sales" }],
+          "selected": [
+            {
+              "label": "الأكثر مبيعاً رسمياً (Salla Sales)",
+              "value": "sales",
+              "key": "bs-mode-sales"
+            }
+          ],
           "options": [
-            { "label": "الأكثر مبيعاً رسمياً (Salla Sales)", "value": "sales", "key": "bs-mode-sales" },
-            { "label": "منتجات مختارة يدوياً", "value": "selected", "key": "bs-mode-selected" }
+            {
+              "label": "الأكثر مبيعاً رسمياً (Salla Sales)",
+              "value": "sales",
+              "key": "bs-mode-sales"
+            },
+            {
+              "label": "منتجات مختارة يدوياً",
+              "value": "selected",
+              "key": "bs-mode-selected"
+            }
           ]
         },
         {
@@ -1912,7 +2144,11 @@
           "searchable": true,
           "required": false,
           "conditions": [
-            { "id": "source_mode", "operation": "=", "value": "selected" }
+            {
+              "id": "source_mode",
+              "operation": "=",
+              "value": "selected"
+            }
           ]
         },
         {
@@ -1956,8 +2192,8 @@
     {
       "key": "a1b2c3d4-1107-4000-8000-000000000007",
       "title": {
-        "ar": "NOIR — أحدث المنتجات",
-        "en": "NOIR — New Arrivals"
+        "ar": "أحدث المنتجات",
+        "en": "New Arrivals"
       },
       "icon": "sicon-clock",
       "image": "/images/components/noir-new-arrivals.svg",
@@ -2000,10 +2236,24 @@
           "label": "نمط العرض",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "شبكة تحريرية", "value": "grid", "key": "na-layout-grid" }],
+          "selected": [
+            {
+              "label": "شبكة تحريرية",
+              "value": "grid",
+              "key": "na-layout-grid"
+            }
+          ],
           "options": [
-            { "label": "شبكة تحريرية", "value": "grid", "key": "na-layout-grid" },
-            { "label": "شريط تمرير", "value": "slider", "key": "na-layout-slider" }
+            {
+              "label": "شبكة تحريرية",
+              "value": "grid",
+              "key": "na-layout-grid"
+            },
+            {
+              "label": "شريط تمرير",
+              "value": "slider",
+              "key": "na-layout-slider"
+            }
           ]
         },
         {
@@ -2029,13 +2279,13 @@
     {
       "key": "a1b2c3d4-1108-4000-8000-000000000008",
       "title": {
-        "ar": "NOIR — البانر التحريري",
-        "en": "NOIR — Editorial Banner"
+        "ar": "البانر التحريري",
+        "en": "Editorial Banner"
       },
       "icon": "sicon-rectangle",
       "image": "/images/components/noir-editorial-banner.svg",
       "path": "home.noir-editorial-banner",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -2103,11 +2353,31 @@
           "required": false,
           "value": [],
           "sources": [
-            { "label": "منتج", "key": "products", "value": "products" },
-            { "label": "تصنيف", "key": "categories", "value": "categories" },
-            { "label": "صفحة تعريفية", "key": "pages", "value": "pages" },
-            { "label": "التخفيضات", "key": "offers_link", "value": "offers_link" },
-            { "label": "رابط خارجي", "key": "custom", "value": "custom" }
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
           ]
         },
         {
@@ -2118,11 +2388,29 @@
           "label": "اتجاه العرض",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "نص فوق الصورة", "value": "overlay", "key": "eb-dir-overlay" }],
+          "selected": [
+            {
+              "label": "نص فوق الصورة",
+              "value": "overlay",
+              "key": "eb-dir-overlay"
+            }
+          ],
           "options": [
-            { "label": "نص فوق الصورة", "value": "overlay", "key": "eb-dir-overlay" },
-            { "label": "صورة يمين / نص يسار", "value": "split-start", "key": "eb-dir-start" },
-            { "label": "نص يمين / صورة يسار", "value": "split-end", "key": "eb-dir-end" }
+            {
+              "label": "نص فوق الصورة",
+              "value": "overlay",
+              "key": "eb-dir-overlay"
+            },
+            {
+              "label": "صورة يمين / نص يسار",
+              "value": "split-start",
+              "key": "eb-dir-start"
+            },
+            {
+              "label": "نص يمين / صورة يسار",
+              "value": "split-end",
+              "key": "eb-dir-end"
+            }
           ]
         },
         {
@@ -2133,11 +2421,29 @@
           "label": "محاذاة النص",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "بداية السطر", "value": "start", "key": "eb-align-start" }],
+          "selected": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "eb-align-start"
+            }
+          ],
           "options": [
-            { "label": "بداية السطر", "value": "start", "key": "eb-align-start" },
-            { "label": "توسيط", "value": "center", "key": "eb-align-center" },
-            { "label": "نهاية السطر", "value": "end", "key": "eb-align-end" }
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "eb-align-start"
+            },
+            {
+              "label": "توسيط",
+              "value": "center",
+              "key": "eb-align-center"
+            },
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "eb-align-end"
+            }
           ]
         },
         {
@@ -2148,11 +2454,29 @@
           "label": "ارتفاع القسم",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "متوسط (Medium)", "value": "md", "key": "eb-h-md" }],
+          "selected": [
+            {
+              "label": "متوسط (Medium)",
+              "value": "md",
+              "key": "eb-h-md"
+            }
+          ],
           "options": [
-            { "label": "مدمج (Compact)", "value": "sm", "key": "eb-h-sm" },
-            { "label": "متوسط (Medium)", "value": "md", "key": "eb-h-md" },
-            { "label": "واسع (Tall)", "value": "lg", "key": "eb-h-lg" }
+            {
+              "label": "مدمج (Compact)",
+              "value": "sm",
+              "key": "eb-h-sm"
+            },
+            {
+              "label": "متوسط (Medium)",
+              "value": "md",
+              "key": "eb-h-md"
+            },
+            {
+              "label": "واسع (Tall)",
+              "value": "lg",
+              "key": "eb-h-lg"
+            }
           ]
         }
       ]
@@ -2160,13 +2484,13 @@
     {
       "key": "a1b2c3d4-1109-4000-8000-000000000009",
       "title": {
-        "ar": "NOIR — المجموعة المميزة (Signature Collection)",
-        "en": "NOIR — Signature Collection"
+        "ar": "المجموعة المميزة",
+        "en": "Signature Collection"
       },
       "icon": "sicon-star",
       "image": "/images/components/noir-signature-collection.svg",
       "path": "home.noir-signature-collection",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -2250,10 +2574,26 @@
           "required": false,
           "value": [],
           "sources": [
-            { "label": "تصنيف", "key": "categories", "value": "categories" },
-            { "label": "منتج", "key": "products", "value": "products" },
-            { "label": "صفحة تعريفية", "key": "pages", "value": "pages" },
-            { "label": "رابط خارجي", "key": "custom", "value": "custom" }
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
           ]
         },
         {
@@ -2270,13 +2610,13 @@
     {
       "key": "a1b2c3d4-1110-4000-8000-000000000010",
       "title": {
-        "ar": "NOIR — مجموعات الهدايا والإصدارات",
-        "en": "NOIR — Gift Collections"
+        "ar": "مجموعات الهدايا",
+        "en": "Gift Collections"
       },
       "icon": "sicon-gift",
       "image": "/images/components/noir-gift-collections.svg",
       "path": "home.noir-gift-collections",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -2373,10 +2713,26 @@
               "required": false,
               "value": [],
               "sources": [
-                { "label": "تصنيف", "key": "categories", "value": "categories" },
-                { "label": "منتج", "key": "products", "value": "products" },
-                { "label": "التخفيضات", "key": "offers_link", "value": "offers_link" },
-                { "label": "رابط خارجي", "key": "custom", "value": "custom" }
+                {
+                  "label": "تصنيف",
+                  "key": "categories",
+                  "value": "categories"
+                },
+                {
+                  "label": "منتج",
+                  "key": "products",
+                  "value": "products"
+                },
+                {
+                  "label": "التخفيضات",
+                  "key": "offers_link",
+                  "value": "offers_link"
+                },
+                {
+                  "label": "رابط خارجي",
+                  "key": "custom",
+                  "value": "custom"
+                }
               ]
             }
           ]
@@ -2386,8 +2742,8 @@
     {
       "key": "a1b2c3d4-1111-4000-8000-000000000011",
       "title": {
-        "ar": "NOIR — العلامات التجارية",
-        "en": "NOIR — Brands"
+        "ar": "العلامات التجارية",
+        "en": "Brands"
       },
       "icon": "sicon-tag",
       "image": "/images/components/noir-brands.svg",
@@ -2441,8 +2797,8 @@
     {
       "key": "a1b2c3d4-1112-4000-8000-000000000012",
       "title": {
-        "ar": "NOIR — آراء العملاء",
-        "en": "NOIR — Testimonials"
+        "ar": "آراء العملاء",
+        "en": "Testimonials"
       },
       "icon": "sicon-chat",
       "image": "/images/components/noir-testimonials.svg",
@@ -2476,11 +2832,29 @@
           "label": "مصدر التقييمات",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "جميع التقييمات الرسمية", "value": "all", "key": "rev-all" }],
+          "selected": [
+            {
+              "label": "جميع التقييمات الرسمية",
+              "value": "all",
+              "key": "rev-all"
+            }
+          ],
           "options": [
-            { "label": "جميع التقييمات الرسمية", "value": "all", "key": "rev-all" },
-            { "label": "تقييمات المتجر", "value": "store", "key": "rev-store" },
-            { "label": "تقييمات المنتجات", "value": "products", "key": "rev-products" }
+            {
+              "label": "جميع التقييمات الرسمية",
+              "value": "all",
+              "key": "rev-all"
+            },
+            {
+              "label": "تقييمات المتجر",
+              "value": "store",
+              "key": "rev-store"
+            },
+            {
+              "label": "تقييمات المنتجات",
+              "value": "products",
+              "key": "rev-products"
+            }
           ]
         },
         {
@@ -2491,11 +2865,29 @@
           "label": "الترتيب",
           "source": "Manual",
           "required": true,
-          "selected": [{ "label": "الأحدث", "value": "latest", "key": "rev-latest" }],
+          "selected": [
+            {
+              "label": "الأحدث",
+              "value": "latest",
+              "key": "rev-latest"
+            }
+          ],
           "options": [
-            { "label": "الأحدث", "value": "latest", "key": "rev-latest" },
-            { "label": "الأعلى تقييماً", "value": "top_rating", "key": "rev-top" },
-            { "label": "عشوائي", "value": "random", "key": "rev-random" }
+            {
+              "label": "الأحدث",
+              "value": "latest",
+              "key": "rev-latest"
+            },
+            {
+              "label": "الأعلى تقييماً",
+              "value": "top_rating",
+              "key": "rev-top"
+            },
+            {
+              "label": "عشوائي",
+              "value": "random",
+              "key": "rev-random"
+            }
           ]
         },
         {
@@ -2521,13 +2913,13 @@
     {
       "key": "a1b2c3d4-1113-4000-8000-000000000013",
       "title": {
-        "ar": "NOIR — مقالات المدونة",
-        "en": "NOIR — Editorial Journal"
+        "ar": "المدونة",
+        "en": "Blog"
       },
       "icon": "sicon-newspaper",
       "image": "/images/components/noir-blog.svg",
       "path": "home.noir-blog",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
@@ -2585,13 +2977,13 @@
     {
       "key": "a1b2c3d4-1114-4000-8000-000000000014",
       "title": {
-        "ar": "NOIR — فيديو يوتيوب",
-        "en": "NOIR — Video Showcase"
+        "ar": "فيديو يوتيوب",
+        "en": "YouTube"
       },
       "icon": "sicon-youtube",
       "image": "/images/components/noir-youtube.svg",
       "path": "home.noir-youtube",
-      "is_default": false,
+      "is_default": true,
       "fields": [
         {
           "id": "is_visible",
