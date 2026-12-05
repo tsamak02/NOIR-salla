@@ -84,7 +84,12 @@ pnpm dev
 - بطاقة العرض والتسويق: [`docs/MARKETPLACE_LISTING.md`](./docs/MARKETPLACE_LISTING.md)
 - سجل التغييرات: [`CHANGELOG.md`](./CHANGELOG.md)
 
-**ملاحظة قبل النشر في بوابة شركاء سلة:** حدّث حقول `repository` و`author_email` وأضف `support_url` في [`twilight.json`](./twilight.json) بالبيانات الرسمية الفعلية لحساب المطور قبل إرسال طلب المراجعة.
+**بيانات الدعم والنشر (معتمدة):**
+- المستودع: https://github.com/tsamak02/NOIR-salla
+- البريد: `info@mubreq.com`
+- واتساب / جوال: `0570848681` — https://wa.me/966570848681
+- السعر المعتمد للإدراج: **280 ر.س**
+- الحقول في [`twilight.json`](./twilight.json): `repository` / `author_email` / `support_url`
 
 ---
 

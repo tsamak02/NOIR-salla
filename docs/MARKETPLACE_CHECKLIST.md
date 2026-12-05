@@ -33,9 +33,11 @@
 
 ## 2. يحتاج مراجعة من المطور قبل الرفع (Needs Review)
 
-- [ ] **تحديث بيانات الهوية البرمجية في `twilight.json`**:
-  - السطر `8`: استبدال `"repository": "https://github.com/noir-theme/noir-salla"` برابط مستودع Git الرسمي الفعلي للثيم.
-  - السطر `9`: استبدال `"author_email": "support@noir-theme.dev"` بالبريد الرسمي المعتمد للدعم الفني في حساب الشريك، وإضافة `"support_url"` بالرابط الفعلي للدعم.
+- [x] **تحديث بيانات الهوية البرمجية في `twilight.json`**:
+  - `repository`: `https://github.com/tsamak02/NOIR-salla`
+  - `author_email`: `info@mubreq.com`
+  - `support_url`: `https://wa.me/966570848681`
+  - السعر المعتمد للإدراج: **280 ر.س** · الجوال/واتساب: `0570848681`
 - [ ] **فحص Linter مخصص في `package.json`**:
   - القالب لا يحتوي حالياً على سكربت `lint` (مثل ESLint) في `package.json`؛ تم الفحص عبر `tsc --noEmit` + `twilight-check-manifest --strict` + فحص IDE `ReadLints` (0 أخطاء). يمكن إضافة ESLint اختيارياً لخطوط CI المستقبلية.
 - [ ] **المعاينة البصرية التفاعلية وفحص جميع أقسام NOIR الـ 14 على متجر تجريبي خاص بالثيم (Live NOIR Store Verification)**:

@@ -1,20 +1,11 @@
-# بيانات الإدراج المطلوبة من المطوّر (لا تُخترع)
+# بيانات الإدراج — مكتملة من المطوّر
 
-حُذفت القيم الوهمية من `twilight.json`:
+تم اعتماد القيم التالية في `twilight.json` و`docs/MARKETPLACE_LISTING.md`:
 
-- كان: `repository` = `https://github.com/noir-theme/noir-salla` (وهمي)
-- كان: `author_email` = `support@noir-theme.dev` (وهمي)
-- الحالة الآن: حقول فارغة بانتظار قيمك الحقيقية
-
-## أرسل القيم التالية للمتابعة
-
-| الحقل | الاستخدام | مثال شكل القيمة |
-| --- | --- | --- |
-| `repository` | رابط مستودع GitHub الخاص بعد إنشائه | `https://github.com/<org-or-user>/noir-salla-theme` |
-| `author_email` | بريد دعم حقيقي يصل إليه التجار | بريدك المعتمد لدى شركاء سلة |
-| `support_url` | صفحة/مستندات دعم (اختياري لكن موصى) | رابط توثيق أو نموذج تواصل |
-| رقم جوال الدعم | بطاقة الإدراج في بوابة الشركاء | رقم سعودي فعّال |
-| سعر الثيم | مطلوب قبل Send publication request | رقم بالريال (قرارك التجاري) |
-| فئة الثيم في السوق | اختيار 1–3 فئات في البوابة | عطور / تجميل / هدايا… |
-
-بعد استلام القيم تُحدَّث `twilight.json` و`docs/MARKETPLACE_LISTING.md` ثم يُعاد `pnpm check:manifest --strict`.
+| الحقل | القيمة |
+| --- | --- |
+| `repository` | https://github.com/tsamak02/NOIR-salla |
+| `author_email` | info@mubreq.com |
+| `support_url` | https://wa.me/966570848681 |
+| الجوال / واتساب | 0570848681 |
+| سعر الثيم | 280 ر.س |
