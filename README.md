@@ -88,7 +88,7 @@ pnpm dev
 - المستودع: https://github.com/tsamak02/NOIR-salla
 - البريد: `info@mubreq.com`
 - واتساب / جوال: `0570848681` — https://wa.me/966570848681
-- السعر المعتمد للإدراج: **280 ر.س**
+- السعر المعتمد للإدراج: **250 ر.س**
 - الحقول في [`twilight.json`](./twilight.json): `repository` / `author_email` / `support_url`
 
 ---
